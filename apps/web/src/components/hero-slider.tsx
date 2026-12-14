@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import clsx from "clsx";
 import { Mascot } from "./mascot";
+import { useAuth } from "./auth/auth-provider";
 
 type Slide = {
   title: string;
@@ -24,7 +25,7 @@ const SLIDES: Slide[] = [
   {
     title: "Kabul ihtimalini yüzde ile gör",
     text: "Puanlarını gir, sana en uygun programları ihtimale göre sıralayalım.",
-    cta: { href: "/kayit", label: "Ücretsiz başla" },
+    cta: { href: "/puanlarim", label: "Puanlarımı gir" },
     art: <GaugeArt />,
   },
   {
@@ -41,6 +42,7 @@ export function HeroSlider() {
   const [index, setIndex] = useState(0);
   const [dir, setDir] = useState(1);
   const [paused, setPaused] = useState(false);
+  const { user } = useAuth();
 
   const go = useCallback((next: number) => {
     setDir(next > index || (index === SLIDES.length - 1 && next === 0) ? 1 : -1);
@@ -85,9 +87,15 @@ export function HeroSlider() {
               <Link href={slide.cta.href} className="btn btn-primary w-full sm:w-auto">
                 {slide.cta.label}
               </Link>
-              <Link href="/giris" className="btn btn-outline w-full sm:w-auto">
-                Hesabım var
-              </Link>
+              {user ? (
+                <Link href="/hesabim" className="btn btn-outline w-full sm:w-auto">
+                  Hesabım
+                </Link>
+              ) : (
+                <Link href="/kayit" className="btn btn-outline w-full sm:w-auto">
+                  Davet kodum var
+                </Link>
+              )}
             </div>
           </motion.div>
         </AnimatePresence>

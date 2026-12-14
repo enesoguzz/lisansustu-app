@@ -11,3 +11,16 @@ export const NAV = [
   { href: "/hazirlik", label: "Sınav Hazırlık" },
   { href: "/rehber", label: "Rehberler" },
 ];
+
+/**
+ * Yasal metinlerde geçen veri sorumlusu bilgileri. Siteyi herkese açmadan önce doldurulmalı;
+ * boş kaldıkça KVKK ve Gizlilik sayfaları bunu açıkça yazar.
+ */
+export const LEGAL = {
+  /** Gerçek kişi adı ya da şirket unvanı */
+  controller: "",
+  /** Başvuruların yapılacağı e-posta adresi */
+  email: "",
+  /** Tebligat adresi */
+  address: "",
+};

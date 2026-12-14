@@ -1,8 +1,16 @@
 import type { Metadata } from "next";
-import { ComingSoon } from "@/components/coming-soon";
+import { Fresh } from "@/components/auth/fresh";
+import { AccessGate } from "@/components/catalog/access-gate";
+import { ProgramsPage } from "@/components/catalog/programs";
 
 export const metadata: Metadata = { title: "Programlar" };
 
 export default function Page() {
-  return <ComingSoon title="Programlar" text="Yüksek lisans ve doktora ilanları çok yakında burada." />;
+  return (
+    <Fresh>
+      <AccessGate>
+        <ProgramsPage />
+      </AccessGate>
+    </Fresh>
+  );
 }

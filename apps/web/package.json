@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "e2e": "node e2e/uyelik.cjs"
+    "e2e": "node e2e/run.cjs",
+    "typecheck": "tsc --noEmit",
+    "demo": "node e2e/demo.cjs"
   },
   "dependencies": {
     "@lisansustu/core": "workspace:*",
