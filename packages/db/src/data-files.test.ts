@@ -1,5 +1,5 @@
 /**
- * Depodaki içe aktarma dosyaları (`data/imports/*.json`): sitenin yaptığı denetimden hatasız geçmeli ve
+ * Depodaki içe aktarma dosyaları (`data/imports/*.json`, `data/ornek/*.json`): sitenin yaptığı denetimden hatasız geçmeli ve
  * gerçek tablolara yazılabilmelidir. Şema ya da tablolar değiştiğinde eskiyen dosya burada ortaya çıkar.
  */
 import { readFileSync, readdirSync } from "node:fs";
@@ -9,13 +9,17 @@ import { deriveColumns, parseImportText, type ImportPayload } from "@lisansustu/
 import { NOW } from "./fixtures";
 import { createTestDb, type TestDb } from "./harness";
 
-const DIR = fileURLToPath(new URL("../../../data/imports/", import.meta.url));
-const FILES = readdirSync(DIR)
-  .filter((name) => name.endsWith(".json"))
-  .sort();
+const DATA = fileURLToPath(new URL("../../../data/", import.meta.url));
+/** Gerçek ilanlar (imports) ve kapalı deneme için örnek ilanlar (ornek). */
+const FILES = ["imports", "ornek"].flatMap((dir) =>
+  readdirSync(DATA + dir)
+    .filter((name) => name.endsWith(".json"))
+    .sort()
+    .map((name) => `${dir}/${name}`),
+);
 
 function read(file: string) {
-  return parseImportText(readFileSync(DIR + file, "utf8"), NOW);
+  return parseImportText(readFileSync(DATA + file, "utf8"), NOW);
 }
 
 type Summary = {

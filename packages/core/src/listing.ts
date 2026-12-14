@@ -102,7 +102,13 @@ export type Quota = {
 export type Background = { text?: string; fields?: string[]; anyField?: boolean; source?: string };
 export type ExamSlot = { date?: string; time?: string; place?: string; note?: string };
 export type ExamInfo = { written?: ExamSlot; interview?: ExamSlot; note?: string };
-export type Evaluation = { weights?: { item: string; percent: number }[]; passMark?: number; note?: string };
+export type Evaluation = {
+  weights?: { item: string; percent: number }[];
+  passMark?: number;
+  /** Önceki dönemde kabul edilen son adayın puanı (100 üzerinden). Kabul tahmini bunu kullanır. */
+  lastCutoff?: number;
+  note?: string;
+};
 export type DocumentItem = { label: string; detail?: string; count?: number };
 export type Fee = { amount?: number; currency?: Currency; unit?: FeeUnit; note?: string };
 export type Contact = { phone?: string; email?: string; url?: string };
@@ -386,6 +392,13 @@ export const DETAILS_SCHEMA: ObjectNode = {
           },
         },
         passMark: { kind: "number", label: "Başarı notu (100 üzerinden)", min: 0, max: 100 },
+        lastCutoff: {
+          kind: "number",
+          label: "Geçen dönemin taban puanı (100 üzerinden)",
+          min: 0,
+          max: 100,
+          hint: "Kabul edilen son adayın puanı. Biliniyorsa yaz; kabul tahmini daha isabetli olur.",
+        },
         note: note(),
       },
     },

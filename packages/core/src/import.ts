@@ -89,6 +89,7 @@ export const CALL_SCHEMA: ObjectNode = {
     apply_url: { kind: "url", label: "Başvuru adresi" },
     source_url: { kind: "url", label: "Kaynak (ilanın adresi)" },
     source_checked_on: { kind: "date", label: "Kaynağın kontrol edildiği gün" },
+    sample: { kind: "bool", label: "Örnek veri", hint: "Gerçek olmayan, deneme için hazırlanmış ilan. Sitede “Örnek” etiketiyle gösterilir." },
   },
 };
 
@@ -158,6 +159,7 @@ export type RawCall = {
   apply_url?: string;
   source_url?: string;
   source_checked_on?: string;
+  sample?: boolean;
 };
 type RawDoc = {
   format: string;
@@ -189,6 +191,8 @@ export type ImportCall = {
   apply_url: string | null;
   source_url: string | null;
   source_checked_on: string | null;
+  /** true: deneme için hazırlanmış örnek ilan. */
+  sample: boolean;
 };
 export type ImportProgram = { slug: string; name: string; institute: string | null; field: Field | null; url: string | null };
 export type ImportListing = DerivedColumns & {
@@ -252,6 +256,7 @@ export function callRow(raw: RawCall): ImportCall {
     apply_url: raw.apply_url ?? null,
     source_url: raw.source_url ?? null,
     source_checked_on: raw.source_checked_on ?? null,
+    sample: raw.sample ?? false,
   };
 }
 
@@ -347,7 +352,7 @@ function reviewDoc(payload: ImportPayload, prefix: string, now: Date): Issue[] {
     if (start !== null && end !== null && end < start) add("error", at("Dönem ilanı"), "Son başvuru, başvuru başlangıcından önce.");
     if (start === null || end === null) add("warning", at("Dönem ilanı"), "Başvuru tarihleri eksik.");
     if (end !== null && end < now.getTime()) add("warning", at("Dönem ilanı"), "Son başvuru tarihi geçmiş.");
-    if (!call.source_url) add("warning", at("Dönem ilanı"), "Kaynak adresi yazılmamış.");
+    if (!call.source_url && !call.sample) add("warning", at("Dönem ilanı"), "Kaynak adresi yazılmamış.");
     for (const [i, item] of call.timeline.entries()) {
       if (item.date && item.endDate && item.endDate < item.date) add("error", at(`Dönem ilanı › Takvim › Tarih ${i + 1}`), "Bitiş, başlangıçtan önce.");
     }
@@ -535,6 +540,7 @@ export function planImport(payload: ImportPayload, existing: ExistingState): Imp
             apply_url: "başvuru adresi",
             source_url: "kaynak",
             source_checked_on: "kontrol tarihi",
+            sample: "örnek veri işareti",
           },
           ["application_start", "application_end"],
         )

@@ -39,7 +39,17 @@ describe("kurulum", () => {
     const db = await createTestDb();
     expect(migrationFiles().length).toBeGreaterThanOrEqual(4);
     const tables = await db.rows<{ tablename: string }>("select tablename from pg_tables where schemaname = 'public' order by 1");
-    expect(tables.map((t) => t.tablename)).toEqual(["calls", "imports", "listings", "profiles", "programs", "universities", "university_rules"]);
+    expect(tables.map((t) => t.tablename)).toEqual([
+      "app_settings",
+      "calls",
+      "imports",
+      "invite_codes",
+      "listings",
+      "profiles",
+      "programs",
+      "universities",
+      "university_rules",
+    ]);
     await db.close();
   });
 
@@ -51,6 +61,9 @@ describe("kurulum", () => {
   });
 });
 
+/** Bu bölümler sitenin herkese açık hâlini dener; kapalı deneme ayrı bölümde ("kapalı deneme"). */
+const OPEN_SITE = "update public.app_settings set closed_beta = false";
+
 describe("erişim kuralları", () => {
   let db: TestDb;
   let admin: { id: string };
@@ -58,6 +71,7 @@ describe("erişim kuralları", () => {
 
   beforeAll(async () => {
     db = await createTestDb();
+    await db.rows(OPEN_SITE);
     admin = await db.createUser({ admin: true });
     member = await db.createUser();
     await db.pg.exec(SEED);
@@ -223,6 +237,7 @@ describe("yayına alma ve zaman damgaları", () => {
 
   beforeAll(async () => {
     db = await createTestDb();
+    await db.rows(OPEN_SITE);
     admin = await db.createUser({ admin: true });
     await db.pg.exec(SEED);
     // Tetikleyicileri atlayarak eski bir tarih yaz; böylece "değişti mi" sorusu saat hassasiyetine bağlı kalmaz.
@@ -345,6 +360,7 @@ describe("içe aktarma (admin_import)", () => {
 
   beforeAll(async () => {
     db = await createTestDb();
+    await db.rows(OPEN_SITE);
     admin = await db.createUser({ admin: true });
   });
   afterAll(() => db.close());

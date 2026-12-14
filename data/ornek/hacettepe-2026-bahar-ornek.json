@@ -1,0 +1,1315 @@
+{
+  "format": "lisansustu-ilan/1",
+  "university": {
+    "slug": "hacettepe",
+    "name": "Hacettepe Üniversitesi",
+    "short_name": "Hacettepe",
+    "city": "Ankara",
+    "kind": "devlet",
+    "website": "https://www.hacettepe.edu.tr"
+  },
+  "call": {
+    "academic_year": 2026,
+    "semester": "bahar",
+    "title": "Hacettepe 2026-2027 Bahar Lisansüstü Başvuruları (örnek)",
+    "application_start": "2026-12-08T09:00:00+03:00",
+    "application_end": "2027-01-05T17:00:00+03:00",
+    "timeline": [
+      {
+        "label": "Başvurular",
+        "date": "2026-12-08",
+        "endDate": "2027-01-05"
+      },
+      {
+        "label": "Mülakata çağrılanların ilanı",
+        "date": "2027-01-09"
+      },
+      {
+        "label": "Mülakatlar",
+        "date": "2027-01-12",
+        "endDate": "2027-01-15"
+      },
+      {
+        "label": "Sonuçların ilanı",
+        "date": "2027-01-19"
+      },
+      {
+        "label": "Kesin kayıt",
+        "date": "2027-01-23",
+        "endDate": "2027-01-25"
+      }
+    ],
+    "notes": "ÖRNEK VERİ: Bu dönem ilanı kapalı deneme için hazırlanmıştır. Tarihler, kontenjanlar ve şartlar gerçek değildir.",
+    "apply_url": "https://www.hacettepe.edu.tr",
+    "sample": true
+  },
+  "listings": [
+    {
+      "program": {
+        "name": "Halk Sağlığı",
+        "institute": "Sağlık Bilimleri Enstitüsü",
+        "field": "saglik"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": false,
+      "details": {
+        "quota": {
+          "main": 21
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            },
+            {
+              "type": "EA",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.75
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-14",
+            "time": "14.00",
+            "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Halk Sağlığı",
+        "institute": "Sağlık Bilimleri Enstitüsü",
+        "field": "saglik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 7
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 75
+            },
+            {
+              "type": "EA",
+              "min": 75
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-12",
+            "time": "14.00",
+            "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 73.5,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Hemşirelik",
+        "institute": "Sağlık Bilimleri Enstitüsü",
+        "field": "saglik"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 24
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            },
+            {
+              "type": "EA",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Her lisans alanından başvurulabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-13",
+            "time": "10.00",
+            "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Hemşirelik",
+        "institute": "Sağlık Bilimleri Enstitüsü",
+        "field": "saglik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 4
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 70
+            },
+            {
+              "type": "EA",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-13",
+            "time": "10.00",
+            "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 72,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Psikoloji",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "sosyal"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 19
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 65
+            },
+            {
+              "type": "SOZ",
+              "min": 65
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-13",
+            "time": "10.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Bilgisayar Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 20
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 65
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.75
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Her lisans alanından başvurulabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-13",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Bilgisayar Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 3
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 75
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-12",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 81,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Moleküler Biyoloji ve Genetik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 22
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 65
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-15",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Eğitim Yönetimi",
+        "institute": "Eğitim Bilimleri Enstitüsü",
+        "field": "egitim"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 13
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 60
+            },
+            {
+              "type": "SOZ",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Her lisans alanından başvurulabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-15",
+            "time": "10.00",
+            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 73,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Eğitim Yönetimi",
+        "institute": "Eğitim Bilimleri Enstitüsü",
+        "field": "egitim"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 6
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-15",
+            "time": "10.00",
+            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 71,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Rehberlik ve Psikolojik Danışmanlık",
+        "institute": "Eğitim Bilimleri Enstitüsü",
+        "field": "egitim"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 14
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.75
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Her lisans alanından başvurulabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-13",
+            "time": "10.00",
+            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Tarih",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "beseri"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 22
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SOZ",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-12",
+            "time": "10.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Tarih",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "beseri"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 8
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SOZ",
+              "min": 75
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Her lisans alanından başvurulabilir.",
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-14",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.hacettepe.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    }
+  ]
+}
