@@ -105,13 +105,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-27",
-            "time": "14.00",
+            "date": "2027-01-29",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -153,7 +153,255 @@
           }
         ],
         "fee": {
-          "amount": 205000,
+          "amount": 260000,
+          "currency": "TRY",
+          "unit": "yil",
+          "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.sabanciuniv.edu"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Bilgisayar Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "doktora",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 4,
+          "prep": 2
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 85
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-27",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
+        },
+        "contact": {
+          "url": "https://www.sabanciuniv.edu"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Elektrik-Elektronik Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "yl-tezli",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 20,
+          "prep": 2
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 65
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.75
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-28",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "amount": 160000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -170,12 +418,12 @@
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "muhendislik"
       },
-      "degree": "yl-tezli",
+      "degree": "doktora",
       "language": "en",
-      "accepting": false,
+      "accepting": true,
       "details": {
         "quota": {
-          "main": 13,
+          "main": 5,
           "prep": 2
         },
         "ales": {
@@ -183,6 +431,139 @@
           "options": [
             {
               "type": "SAY",
+              "min": 80
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-29",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
+        },
+        "contact": {
+          "url": "https://www.sabanciuniv.edu"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Endüstri Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "yl-tezli",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 16,
+          "prep": 2
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 70
+            },
+            {
+              "type": "EA",
               "min": 70
             }
           ],
@@ -225,132 +606,6 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-29",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 78,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "amount": 300000,
-          "currency": "TRY",
-          "unit": "yil",
-          "note": "Başarılı öğrencilere kısmi burs verilebilir."
-        },
-        "contact": {
-          "url": "https://www.sabanciuniv.edu"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Endüstri Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "yl-tezli",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 12,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 65
-            },
-            {
-              "type": "EA",
-              "min": 65
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.75
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
           "anyField": true
         },
         "exam": {
@@ -376,264 +631,6 @@
             }
           ],
           "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "amount": 280000,
-          "currency": "TRY",
-          "unit": "yil",
-          "note": "Başarılı öğrencilere kısmi burs verilebilir."
-        },
-        "contact": {
-          "url": "https://www.sabanciuniv.edu"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Endüstri Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "doktora",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 5
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 75
-            },
-            {
-              "type": "EA",
-              "min": 75
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-30",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 79,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
-        },
-        "contact": {
-          "url": "https://www.sabanciuniv.edu"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Veri Bilimi",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "disiplinlerarasi"
-      },
-      "degree": "yl-tezli",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 14,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 75
-            },
-            {
-              "type": "EA",
-              "min": 75
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.75
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-28",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 87,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -673,12 +670,136 @@
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "disiplinlerarasi"
       },
+      "degree": "yl-tezli",
+      "language": "en",
+      "accepting": false,
+      "details": {
+        "quota": {
+          "main": 11
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 70
+            },
+            {
+              "type": "EA",
+              "min": 70
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-29",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 88.5,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "amount": 170000,
+          "currency": "TRY",
+          "unit": "yil",
+          "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.sabanciuniv.edu"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Veri Bilimi",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "disiplinlerarasi"
+      },
       "degree": "doktora",
       "language": "en",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 4,
+          "main": 2,
           "prep": 2
         },
         "ales": {
@@ -763,7 +884,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 87.5,
+          "lastCutoff": 88,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -866,13 +987,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
             "date": "2027-01-30",
-            "time": "10.00",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -914,7 +1035,7 @@
           }
         ],
         "fee": {
-          "amount": 180000,
+          "amount": 155000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -936,7 +1057,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 4,
+          "main": 5,
           "prep": 2
         },
         "ales": {
@@ -991,13 +1112,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-30",
-            "time": "10.00",
+            "date": "2027-01-27",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -1021,7 +1141,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 76.5,
+          "lastCutoff": 77.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1070,116 +1190,11 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 54
+          "main": 43
         },
         "ales": {
           "required": false,
           "note": "Tezsiz programlarda ALES istenmez."
-        },
-        "gpa": {
-          "min4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 100
-            }
-          ],
-          "passMark": 50
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "amount": 170000,
-          "currency": "TRY",
-          "unit": "yil",
-          "note": "Başarılı öğrencilere kısmi burs verilebilir."
-        },
-        "contact": {
-          "url": "https://www.sabanciuniv.edu"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Siyaset Bilimi ve Kamu Yönetimi",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
-      },
-      "degree": "yl-tezli",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 14,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "EA",
-              "min": 70
-            },
-            {
-              "type": "SOZ",
-              "min": 70
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
         },
         "gpa": {
           "min4": 2.75
@@ -1212,12 +1227,115 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 100
+            }
+          ],
+          "passMark": 50
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "amount": 270000,
+          "currency": "TRY",
+          "unit": "yil",
+          "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.sabanciuniv.edu"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "yl-tezli",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 21,
+          "prep": 2
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 65
+            },
+            {
+              "type": "SOZ",
+              "min": 65
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-27",
+            "date": "2027-01-29",
             "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -1238,7 +1356,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 78.5,
+          "lastCutoff": 77.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1261,7 +1379,7 @@
           }
         ],
         "fee": {
-          "amount": 180000,
+          "amount": 285000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -1283,7 +1401,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 6,
+          "main": 5,
           "prep": 2
         },
         "ales": {
@@ -1291,11 +1409,11 @@
           "options": [
             {
               "type": "EA",
-              "min": 80
+              "min": 75
             },
             {
               "type": "SOZ",
-              "min": 80
+              "min": 75
             }
           ],
           "substitutes": [
@@ -1343,7 +1461,7 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-27",
+            "date": "2027-01-28",
             "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -1416,14 +1534,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 54
+          "main": 58
         },
         "ales": {
           "required": false,
           "note": "Tezsiz programlarda ALES istenmez."
         },
         "gpa": {
-          "min4": 2.75
+          "min4": 3
         },
         "language": {
           "required": true,
@@ -1453,7 +1571,6 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "evaluation": {
@@ -1482,7 +1599,7 @@
           }
         ],
         "fee": {
-          "amount": 180000,
+          "amount": 300000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."

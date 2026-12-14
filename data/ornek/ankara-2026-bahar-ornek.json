@@ -73,266 +73,12 @@
           "required": false
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-08",
-            "time": "10.00",
-            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Uluslararası İlişkiler",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 13
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "EA",
-              "min": 60
-            },
-            {
-              "type": "SOZ",
-              "min": 60
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-06",
-            "time": "10.00",
-            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 68.5,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Uluslararası İlişkiler",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
-      },
-      "degree": "yl-tezsiz",
-      "language": "tr",
-      "accepting": false,
-      "details": {
-        "quota": {
-          "main": 32
-        },
-        "ales": {
-          "required": false,
-          "note": "Tezsiz programlarda ALES istenmez."
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 100
-            }
-          ],
-          "passMark": 50
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "fee": {
-          "amount": 47500,
-          "currency": "TRY",
-          "unit": "program"
-        },
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Siyaset Bilimi ve Kamu Yönetimi",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 24
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "EA",
-              "min": 55
-            },
-            {
-              "type": "SOZ",
-              "min": 55
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-06",
+            "date": "2027-01-07",
             "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -353,7 +99,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 67.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -379,27 +124,23 @@
     },
     {
       "program": {
-        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "name": "Kamu Hukuku",
         "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
+        "field": "hukuk"
       },
       "degree": "doktora",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 6
+          "main": 5
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "EA",
-              "min": 65
-            },
-            {
-              "type": "SOZ",
-              "min": 65
+              "min": 70
             }
           ]
         },
@@ -430,13 +171,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "exam": {
           "interview": {
             "date": "2027-01-06",
-            "time": "10.00",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -492,94 +232,24 @@
     },
     {
       "program": {
-        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "name": "Uluslararası İlişkiler",
         "institute": "Sosyal Bilimler Enstitüsü",
         "field": "iktisadi-idari"
-      },
-      "degree": "yl-tezsiz",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 57
-        },
-        "ales": {
-          "required": false,
-          "note": "Tezsiz programlarda ALES istenmez."
-        },
-        "gpa": {
-          "min4": 2.5
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 100
-            }
-          ],
-          "passMark": 50
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "fee": {
-          "amount": 37500,
-          "currency": "TRY",
-          "unit": "program"
-        },
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Tarih",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "beseri"
       },
       "degree": "yl-tezli",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 24
+          "main": 11
         },
         "ales": {
           "required": true,
           "options": [
+            {
+              "type": "EA",
+              "min": 55
+            },
             {
               "type": "SOZ",
               "min": 55
@@ -590,22 +260,7 @@
           "min4": 2
         },
         "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
+          "required": false
         },
         "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
@@ -634,7 +289,543 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 64.5,
+          "lastCutoff": 69.5,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Uluslararası İlişkiler",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 3
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-06",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 68,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Uluslararası İlişkiler",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "yl-tezsiz",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 35
+        },
+        "ales": {
+          "required": false,
+          "note": "Tezsiz programlarda ALES istenmez."
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 100
+            }
+          ],
+          "passMark": 50
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "fee": {
+          "amount": 45000,
+          "currency": "TRY",
+          "unit": "program"
+        },
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 22
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 55
+            },
+            {
+              "type": "SOZ",
+              "min": 55
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-08",
+            "time": "10.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 65,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 7
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-08",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 67,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Siyaset Bilimi ve Kamu Yönetimi",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "yl-tezsiz",
+      "language": "tr",
+      "accepting": false,
+      "details": {
+        "quota": {
+          "main": 38
+        },
+        "ales": {
+          "required": false,
+          "note": "Tezsiz programlarda ALES istenmez."
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 100
+            }
+          ],
+          "passMark": 50
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "fee": {
+          "amount": 35000,
+          "currency": "TRY",
+          "unit": "program"
+        },
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Tarih",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "beseri"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 20
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SOZ",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-06",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 62.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -697,7 +888,7 @@
         "exam": {
           "interview": {
             "date": "2027-01-07",
-            "time": "14.00",
+            "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -742,26 +933,101 @@
     },
     {
       "program": {
-        "name": "Sosyoloji",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "sosyal"
+        "name": "Matematik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 19
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-07",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 65,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Matematik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
       },
       "degree": "doktora",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 8
+          "main": 6
         },
         "ales": {
           "required": true,
           "options": [
             {
-              "type": "SOZ",
-              "min": 65
-            },
-            {
-              "type": "EA",
+              "type": "SAY",
               "min": 65
             }
           ]
@@ -798,9 +1064,219 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-07",
+            "date": "2027-01-06",
             "time": "14.00",
-            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Eğitim Yönetimi",
+        "institute": "Eğitim Bilimleri Enstitüsü",
+        "field": "egitim"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 13
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 60
+            },
+            {
+              "type": "SOZ",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-09",
+            "time": "14.00",
+            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 65.5,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ankara.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Eğitim Yönetimi",
+        "institute": "Eğitim Bilimleri Enstitüsü",
+        "field": "egitim"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 4
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-06",
+            "time": "10.00",
+            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
           }
         },
         "evaluation": {
@@ -856,277 +1332,6 @@
     },
     {
       "program": {
-        "name": "Matematik",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 16
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 55
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-07",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Matematik",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
-      },
-      "degree": "doktora",
-      "language": "tr",
-      "accepting": false,
-      "details": {
-        "quota": {
-          "main": 8
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 65
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Doktora yabancı dil şartı",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 55
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 55
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 66
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-08",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 63,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Eğitim Yönetimi",
-        "institute": "Eğitim Bilimleri Enstitüsü",
-        "field": "egitim"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 13
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "EA",
-              "min": 55
-            },
-            {
-              "type": "SOZ",
-              "min": 55
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-09",
-            "time": "10.00",
-            "place": "Eğitim Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 67.5,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ankara.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
         "name": "Eğitim Yönetimi",
         "institute": "Eğitim Bilimleri Enstitüsü",
         "field": "egitim"
@@ -1136,7 +1341,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 31
+          "main": 32
         },
         "ales": {
           "required": false,
@@ -1149,7 +1354,6 @@
           "required": false
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "evaluation": {
@@ -1174,7 +1378,7 @@
           }
         ],
         "fee": {
-          "amount": 30000,
+          "amount": 35000,
           "currency": "TRY",
           "unit": "program"
         },

@@ -146,7 +146,10 @@ function listingFor(uni, name, degree, rand) {
       : { required: false, note: "Tezsiz programlarda ALES istenmez." },
     gpa: degree === "doktora" ? { min4: 2.5, masterMin4: 3 } : { min4: gpaMin },
     language: languageRule(uni.lang, degree, uni.tier, rand),
-    background: { text: rand() < 0.5 ? "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir." : "Her lisans alanından başvurulabilir.", anyField: rand() < 0.4 },
+    background:
+      rand() < 0.45
+        ? { anyField: true }
+        : { text: "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.", anyField: false },
     exam: thesis
       ? {
           interview: { date: addDays(uni.end, 7 + Math.floor(rand() * 4)), time: rand() < 0.5 ? "10.00" : "14.00", place: `${p.institute}, toplantı salonu` },

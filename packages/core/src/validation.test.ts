@@ -1,3 +1,4 @@
+import { applicationState } from "./dates";
 import { describe, expect, it } from "vitest";
 import { MAX_PASSWORD_BYTES, MIN_PASSWORD, hasNonAsciiLetter, isPasswordTooLong, isValidEmail, normalizeEmail, normalizePhone } from "./validation";
 
@@ -85,5 +86,17 @@ describe("şifre uzunluğu", () => {
     // Emoji dört bayt
     expect(isPasswordTooLong("🙂".repeat(18))).toBe(false);
     expect(isPasswordTooLong("🙂".repeat(19))).toBe(true);
+  });
+});
+
+
+describe("başvuru durumu", () => {
+  const now = new Date("2026-12-14T12:00:00+03:00");
+  it("açık, yakında, kapandı", () => {
+    expect(applicationState("2026-12-01T09:00:00+03:00", "2026-12-26T17:00:00+03:00", now)).toEqual({ state: "acik", days: 12 });
+    expect(applicationState("2026-12-14T09:00:00+03:00", "2026-12-14T17:00:00+03:00", now)).toEqual({ state: "acik", days: 0 });
+    expect(applicationState("2026-12-20T09:00:00+03:00", "2027-01-20T17:00:00+03:00", now)).toEqual({ state: "yakinda", days: 6 });
+    expect(applicationState("2026-11-24T09:00:00+03:00", "2026-12-11T17:00:00+03:00", now)).toEqual({ state: "kapandi", days: null });
+    expect(applicationState(null, null, now)).toEqual({ state: "bilinmiyor", days: null });
   });
 });

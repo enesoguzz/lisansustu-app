@@ -73,13 +73,12 @@
           "required": false
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-19",
-            "time": "14.00",
+            "date": "2027-01-21",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -140,7 +139,7 @@
           "options": [
             {
               "type": "SAY",
-              "min": 70
+              "min": 65
             }
           ]
         },
@@ -171,13 +170,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-18",
-            "time": "14.00",
+            "date": "2027-01-20",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -201,7 +199,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 68.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -265,13 +262,13 @@
           "required": false
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-20",
-            "time": "10.00",
+            "date": "2027-01-19",
+            "time": "14.00",
             "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -291,6 +288,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 66.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -316,6 +314,118 @@
     },
     {
       "program": {
+        "name": "Halk Sağlığı",
+        "institute": "Sağlık Bilimleri Enstitüsü",
+        "field": "saglik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": false,
+      "details": {
+        "quota": {
+          "main": 8
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 65
+            },
+            {
+              "type": "EA",
+              "min": 65
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-21",
+            "time": "14.00",
+            "place": "Sağlık Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ege.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
         "name": "Bilgisayar Mühendisliği",
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "muhendislik"
@@ -325,14 +435,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 22
+          "main": 18
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 60
+              "min": 65
             }
           ]
         },
@@ -358,13 +468,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-18",
-            "time": "14.00",
+            "date": "2027-01-21",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -384,7 +494,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 76,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -396,116 +505,6 @@
           },
           {
             "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ege.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Bilgisayar Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "doktora",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 5
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 70
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Doktora yabancı dil şartı",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 55
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 55
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 66
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-20",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 74.5,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -529,7 +528,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 14
+          "main": 17
         },
         "ales": {
           "required": true,
@@ -556,8 +555,8 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-21",
-            "time": "10.00",
+            "date": "2027-01-19",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -577,6 +576,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 65,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -588,120 +588,6 @@
           },
           {
             "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ege.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Sosyoloji",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "sosyal"
-      },
-      "degree": "doktora",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 8
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SOZ",
-              "min": 70
-            },
-            {
-              "type": "EA",
-              "min": 70
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Doktora yabancı dil şartı",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 55
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 55
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 66
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-20",
-            "time": "10.00",
-            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 63.5,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -725,7 +611,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 20
+          "main": 15
         },
         "ales": {
           "required": true,
@@ -741,18 +627,33 @@
           ]
         },
         "gpa": {
-          "min4": 2
+          "min4": 2.5
         },
         "language": {
-          "required": false
+          "required": true,
+          "rules": [
+            {
+              "label": "Yabancı dil",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 50
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 50
+                }
+              ]
+            }
+          ]
         },
         "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-20",
+            "date": "2027-01-19",
             "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -798,101 +699,27 @@
     },
     {
       "program": {
-        "name": "Fizik",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 17
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 60
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-18",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.ege.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Fizik",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
+        "name": "Psikoloji",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "sosyal"
       },
       "degree": "doktora",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 7
+          "main": 3
         },
         "ales": {
           "required": true,
           "options": [
             {
-              "type": "SAY",
-              "min": 65
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
             }
           ]
         },
@@ -923,14 +750,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-19",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+            "date": "2027-01-21",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
         "evaluation": {
@@ -953,6 +779,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 76.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -971,6 +798,85 @@
           {
             "label": "Araştırma önerisi",
             "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.ege.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Fizik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 24
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-21",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 61,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
           },
           {
             "label": "Niyet mektubu",

@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "e2e": "node e2e/run.cjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "demo": "node e2e/demo.cjs"
   },
   "dependencies": {
     "@lisansustu/core": "workspace:*",

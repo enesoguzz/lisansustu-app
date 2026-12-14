@@ -104,12 +104,12 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-23",
+            "date": "2027-01-22",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -152,138 +152,10 @@
           }
         ],
         "fee": {
-          "amount": 200000,
+          "amount": 185000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
-        },
-        "contact": {
-          "url": "https://www.ku.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Bilgisayar Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "doktora",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 6
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 85
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-22",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
         },
         "contact": {
           "url": "https://www.ku.edu.tr"
@@ -356,11 +228,11 @@
         },
         "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-24",
+            "date": "2027-01-22",
             "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -381,7 +253,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 76,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -404,10 +275,142 @@
           }
         ],
         "fee": {
-          "amount": 185000,
+          "amount": 235000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.ku.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "İktisat",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "iktisadi-idari"
+      },
+      "degree": "doktora",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 8
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 75
+            },
+            {
+              "type": "SAY",
+              "min": 75
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-22",
+            "time": "14.00",
+            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 76,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
         },
         "contact": {
           "url": "https://www.ku.edu.tr"
@@ -426,14 +429,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 50
+          "main": 55
         },
         "ales": {
           "required": false,
           "note": "Tezsiz programlarda ALES istenmez."
         },
         "gpa": {
-          "min4": 2.75
+          "min4": 3
         },
         "language": {
           "required": true,
@@ -492,7 +495,7 @@
           }
         ],
         "fee": {
-          "amount": 245000,
+          "amount": 220000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -514,15 +517,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 19,
-          "prep": 2
+          "main": 18
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "EA",
-              "min": 70
+              "min": 65
             }
           ],
           "substitutes": [
@@ -569,8 +571,8 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-22",
-            "time": "14.00",
+            "date": "2027-01-25",
+            "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -590,6 +592,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 80,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -612,7 +615,7 @@
           }
         ],
         "fee": {
-          "amount": 155000,
+          "amount": 205000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -631,10 +634,10 @@
       },
       "degree": "doktora",
       "language": "en",
-      "accepting": true,
+      "accepting": false,
       "details": {
         "quota": {
-          "main": 6,
+          "main": 3,
           "prep": 2
         },
         "ales": {
@@ -642,7 +645,7 @@
           "options": [
             {
               "type": "EA",
-              "min": 75
+              "min": 80
             }
           ],
           "substitutes": [
@@ -685,13 +688,12 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-25",
-            "time": "10.00",
+            "date": "2027-01-24",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -763,116 +765,11 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 37
+          "main": 48
         },
         "ales": {
           "required": false,
           "note": "Tezsiz programlarda ALES istenmez."
-        },
-        "gpa": {
-          "min4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 100
-            }
-          ],
-          "passMark": 50
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "fee": {
-          "amount": 275000,
-          "currency": "TRY",
-          "unit": "yil",
-          "note": "Başarılı öğrencilere kısmi burs verilebilir."
-        },
-        "contact": {
-          "url": "https://www.ku.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Psikoloji",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "sosyal"
-      },
-      "degree": "yl-tezli",
-      "language": "en",
-      "accepting": false,
-      "details": {
-        "quota": {
-          "main": 11,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "EA",
-              "min": 75
-            },
-            {
-              "type": "SOZ",
-              "min": 75
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
         },
         "gpa": {
           "min4": 2.75
@@ -906,11 +803,115 @@
         },
         "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
+          "anyField": false
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 100
+            }
+          ],
+          "passMark": 50
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "amount": 215000,
+          "currency": "TRY",
+          "unit": "yil",
+          "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.ku.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Psikoloji",
+        "institute": "Sosyal Bilimler Enstitüsü",
+        "field": "sosyal"
+      },
+      "degree": "yl-tezli",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 10
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "EA",
+              "min": 70
+            },
+            {
+              "type": "SOZ",
+              "min": 70
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-22",
+            "date": "2027-01-25",
             "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -931,6 +932,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 90,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -953,7 +955,7 @@
           }
         ],
         "fee": {
-          "amount": 200000,
+          "amount": 270000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -972,10 +974,10 @@
       },
       "degree": "doktora",
       "language": "en",
-      "accepting": true,
+      "accepting": false,
       "details": {
         "quota": {
-          "main": 3,
+          "main": 2,
           "prep": 2
         },
         "ales": {
@@ -1030,13 +1032,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "exam": {
           "interview": {
             "date": "2027-01-23",
-            "time": "14.00",
+            "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -1060,7 +1061,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 86.5,
+          "lastCutoff": 88,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1109,8 +1110,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 16,
-          "prep": 2
+          "main": 11
         },
         "ales": {
           "required": true,
@@ -1160,12 +1160,12 @@
         },
         "background": {
           "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": true
+          "anyField": false
         },
         "exam": {
           "interview": {
             "date": "2027-01-22",
-            "time": "10.00",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -1185,6 +1185,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 79.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1207,10 +1208,138 @@
           }
         ],
         "fee": {
-          "amount": 255000,
+          "amount": 210000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
+        },
+        "contact": {
+          "url": "https://www.ku.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Moleküler Biyoloji ve Genetik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "doktora",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 4
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 75
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-25",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 78,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "fee": {
+          "note": "Kabul edilen doktora öğrencileri ücretten muaftır ve burs alır."
         },
         "contact": {
           "url": "https://www.ku.edu.tr"
@@ -1229,18 +1358,19 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 10
+          "main": 11,
+          "prep": 2
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 75
+              "min": 70
             },
             {
               "type": "EA",
-              "min": 75
+              "min": 70
             }
           ],
           "substitutes": [
@@ -1308,7 +1438,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 87,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1407,13 +1536,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-24",
-            "time": "10.00",
+            "date": "2027-01-23",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -1486,7 +1614,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 21,
+          "main": 12,
           "prep": 2
         },
         "ales": {
@@ -1494,11 +1622,11 @@
           "options": [
             {
               "type": "EA",
-              "min": 70
+              "min": 65
             },
             {
               "type": "SOZ",
-              "min": 70
+              "min": 65
             }
           ],
           "substitutes": [
@@ -1510,7 +1638,7 @@
           ]
         },
         "gpa": {
-          "min4": 3
+          "min4": 2.75
         },
         "language": {
           "required": true,
@@ -1545,7 +1673,7 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-24",
+            "date": "2027-01-22",
             "time": "10.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -1566,7 +1694,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 80.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1589,7 +1716,7 @@
           }
         ],
         "fee": {
-          "amount": 270000,
+          "amount": 230000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."
@@ -1611,7 +1738,8 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 4
+          "main": 5,
+          "prep": 2
         },
         "ales": {
           "required": true,
@@ -1665,13 +1793,12 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-23",
-            "time": "10.00",
+            "date": "2027-01-25",
+            "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
         },
@@ -1695,7 +1822,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 81,
+          "lastCutoff": 79.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1744,7 +1871,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 30
+          "main": 37
         },
         "ales": {
           "required": false,
@@ -1781,7 +1908,6 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "evaluation": {
@@ -1810,7 +1936,7 @@
           }
         ],
         "fee": {
-          "amount": 160000,
+          "amount": 270000,
           "currency": "TRY",
           "unit": "yil",
           "note": "Başarılı öğrencilere kısmi burs verilebilir."

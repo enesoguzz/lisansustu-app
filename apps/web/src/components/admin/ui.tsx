@@ -11,6 +11,7 @@ const TABS = [
   { href: "/yonetim", label: "Dönem ilanları", match: ["/yonetim", "/yonetim/donem", "/yonetim/ilan"] },
   { href: "/yonetim/ice-aktar", label: "Dosyadan içe aktar", match: ["/yonetim/ice-aktar"] },
   { href: "/yonetim/universiteler", label: "Üniversiteler", match: ["/yonetim/universiteler", "/yonetim/universite"] },
+  { href: "/yonetim/davetler", label: "Kapalı deneme", match: ["/yonetim/davetler"] },
 ];
 
 /**

@@ -51,12 +51,30 @@ export function Dashboard() {
                           {call.application_end ? ` · Son başvuru ${formatDateTime(call.application_end)}` : ""}
                         </span>
                       </span>
+                      {call.sample && <Badge tone="neutral">Örnek</Badge>}
                       <Badge tone={call.status === "yayinda" ? "ok" : "warn"}>{call.status === "yayinda" ? "Yayında" : "Taslak"}</Badge>
                     </Link>
                   </li>
                 ))}
               </ul>
             )}
+          </Panel>
+
+          <Panel title="Elle ilan girmek">
+            <ol className="list-decimal space-y-1 pl-5 font-semibold text-navy">
+              <li>
+                <Link href="/yonetim/universiteler" className="font-extrabold underline">
+                  Üniversiteler
+                </Link>{" "}
+                sekmesinden üniversiteyi aç ya da “Üniversite ekle” ile yenisini oluştur.
+              </li>
+              <li>Üniversitenin sayfasında “Yeni dönem ilanı” ile dönemi ve başvuru tarihlerini yaz.</li>
+              <li>Dönem ilanının sayfasında “İlan ekle” ile programı ve derecesini seç, ardından ALES, not ortalaması, dil, kontenjan ve belgeleri doldur.</li>
+              <li>Hepsini kontrol edince dönem ilanını “Yayına al”. Taslaklar yalnızca yöneticilere görünür.</li>
+            </ol>
+            <p className="mt-3 text-sm font-semibold text-navy-muted">
+              Kabul tahmininin daha isabetli olması için ilanın “Değerlendirme” bölümüne ağırlıkları ve biliyorsan geçen dönemin taban puanını yaz.
+            </p>
           </Panel>
 
           {data.imports.length > 0 && (

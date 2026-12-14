@@ -73,12 +73,12 @@
           "required": false
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-17",
+            "date": "2027-01-18",
             "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -137,7 +137,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 5
+          "main": 3
         },
         "ales": {
           "required": true,
@@ -175,12 +175,11 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-15",
+            "date": "2027-01-16",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -205,7 +204,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 80,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -251,183 +249,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 17
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 65
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-15",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.yildiz.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Endüstri Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 20
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 65
-            },
-            {
-              "type": "EA",
-              "min": 65
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-18",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 75,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.yildiz.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Mimarlık",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "mimarlik"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 15
+          "main": 24
         },
         "ales": {
           "required": true,
@@ -435,21 +257,16 @@
             {
               "type": "SAY",
               "min": 60
-            },
-            {
-              "type": "EA",
-              "min": 60
             }
           ]
         },
         "gpa": {
-          "min4": 2.5
+          "min4": 2.75
         },
         "language": {
           "required": false
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
           "anyField": true
         },
         "exam": {
@@ -475,7 +292,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 75,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -501,27 +317,23 @@
     },
     {
       "program": {
-        "name": "Mimarlık",
+        "name": "İnşaat Mühendisliği",
         "institute": "Fen Bilimleri Enstitüsü",
-        "field": "mimarlik"
+        "field": "muhendislik"
       },
       "degree": "doktora",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 6
+          "main": 8
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 75
-            },
-            {
-              "type": "EA",
-              "min": 75
+              "min": 70
             }
           ]
         },
@@ -552,7 +364,203 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-18",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.yildiz.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Endüstri Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 18
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            },
+            {
+              "type": "EA",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-15",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 75,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.yildiz.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Endüstri Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 5
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 70
+            },
+            {
+              "type": "EA",
+              "min": 70
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
@@ -614,7 +622,7 @@
     },
     {
       "program": {
-        "name": "Şehir ve Bölge Planlama",
+        "name": "Mimarlık",
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "mimarlik"
       },
@@ -623,50 +631,35 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 23
+          "main": 17
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 65
+              "min": 60
             },
             {
               "type": "EA",
-              "min": 65
+              "min": 60
             }
           ]
         },
         "gpa": {
-          "min4": 2.75
+          "min4": 2.5
         },
         "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
+          "required": false
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
             "date": "2027-01-18",
-            "time": "14.00",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -711,7 +704,7 @@
     },
     {
       "program": {
-        "name": "Şehir ve Bölge Planlama",
+        "name": "Mimarlık",
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "mimarlik"
       },
@@ -720,7 +713,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 7
+          "main": 6
         },
         "ales": {
           "required": true,
@@ -762,12 +755,208 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-18",
+            "date": "2027-01-15",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 75,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.yildiz.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Şehir ve Bölge Planlama",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "mimarlik"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 15
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 65
+            },
+            {
+              "type": "EA",
+              "min": 65
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-17",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 70,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          }
+        ],
+        "contact": {
+          "url": "https://www.yildiz.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Şehir ve Bölge Planlama",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "mimarlik"
+      },
+      "degree": "doktora",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 8
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 75
+            },
+            {
+              "type": "EA",
+              "min": 75
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "Doktora yabancı dil şartı",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 55
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 55
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 66
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-15",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -792,6 +981,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 72,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -833,50 +1023,34 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 19
+          "main": 12
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 70
+              "min": 65
             },
             {
               "type": "EA",
-              "min": 70
+              "min": 65
             }
           ]
         },
         "gpa": {
-          "min4": 2.5
+          "min4": 2.75
         },
         "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "Yabancı dil",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 50
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 50
-                }
-              ]
-            }
-          ]
+          "required": false
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-15",
-            "time": "10.00",
+            "date": "2027-01-16",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -896,7 +1070,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 81.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -926,101 +1099,26 @@
     },
     {
       "program": {
-        "name": "Matematik",
+        "name": "Veri Bilimi",
         "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
-      },
-      "degree": "yl-tezli",
-      "language": "tr",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 21
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 60
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5
-        },
-        "language": {
-          "required": false
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-18",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 69,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          }
-        ],
-        "contact": {
-          "url": "https://www.yildiz.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Matematik",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "fen"
+        "field": "disiplinlerarasi"
       },
       "degree": "doktora",
       "language": "tr",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 6
+          "main": 4
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
+              "min": 75
+            },
+            {
+              "type": "EA",
               "min": 75
             }
           ]
@@ -1052,13 +1150,12 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
             "date": "2027-01-16",
-            "time": "14.00",
+            "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -1082,7 +1179,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 69.5,
+          "lastCutoff": 84,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1101,6 +1198,88 @@
           {
             "label": "Araştırma önerisi",
             "detail": "En fazla 2 sayfa."
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.yildiz.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Matematik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "yl-tezli",
+      "language": "tr",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 17
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 60
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.75
+        },
+        "language": {
+          "required": false
+        },
+        "background": {
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-17",
+            "time": "14.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 30
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
           },
           {
             "label": "Niyet mektubu",

@@ -34,3 +34,20 @@ export function sameInstant(a: string | null | undefined, b: string | null | und
   if (!a || !b) return !a && !b;
   return Date.parse(a) === Date.parse(b);
 }
+
+export type ApplicationState = "acik" | "yakinda" | "kapandi" | "bilinmiyor";
+
+/**
+ * Başvurunun bugünkü durumu ve kalan gün sayısı (Türkiye saatine göre takvim günü).
+ * Son başvuru günü "0 gün kaldı" değil "son gün" olarak gösterilir; bunu arayüz karar verir.
+ */
+export function applicationState(start: string | null | undefined, end: string | null | undefined, now: Date = new Date()): { state: ApplicationState; days: number | null } {
+  const t = now.getTime();
+  const s = start ? Date.parse(start) : NaN;
+  const e = end ? Date.parse(end) : NaN;
+  const dayIndex = (ms: number) => Math.floor((ms + OFFSET_MS) / 86400000);
+  if (!Number.isNaN(e) && t > e) return { state: "kapandi", days: null };
+  if (!Number.isNaN(s) && t < s) return { state: "yakinda", days: dayIndex(s) - dayIndex(t) };
+  if (!Number.isNaN(e)) return { state: "acik", days: dayIndex(e) - dayIndex(t) };
+  return { state: "bilinmiyor", days: null };
+}

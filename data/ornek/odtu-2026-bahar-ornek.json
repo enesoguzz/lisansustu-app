@@ -109,8 +109,8 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-05",
-            "time": "10.00",
+            "date": "2027-01-04",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -159,23 +159,23 @@
     },
     {
       "program": {
-        "name": "Bilgisayar Mühendisliği",
+        "name": "Elektrik-Elektronik Mühendisliği",
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "muhendislik"
       },
-      "degree": "doktora",
+      "degree": "yl-tezli",
       "language": "en",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 5
+          "main": 20
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 80
+              "min": 65
             }
           ],
           "substitutes": [
@@ -187,8 +187,7 @@
           ]
         },
         "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
+          "min4": 3
         },
         "language": {
           "required": true,
@@ -218,12 +217,12 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-03",
+            "date": "2027-01-02",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -236,11 +235,7 @@
             },
             {
               "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
+              "percent": 30
             },
             {
               "item": "Mülakat",
@@ -248,7 +243,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 87.5,
+          "lastCutoff": 80,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -260,13 +255,6 @@
           },
           {
             "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -285,7 +273,7 @@
     },
     {
       "program": {
-        "name": "Elektrik-Elektronik Mühendisliği",
+        "name": "Makina Mühendisliği",
         "institute": "Fen Bilimleri Enstitüsü",
         "field": "muhendislik"
       },
@@ -294,7 +282,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 17,
+          "main": 18,
           "prep": 2
         },
         "ales": {
@@ -344,252 +332,11 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-02",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 30
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "contact": {
-          "url": "https://www.metu.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Elektrik-Elektronik Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "doktora",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 7,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 75
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
           "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-03",
-            "time": "10.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "lastCutoff": 78,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "contact": {
-          "url": "https://www.metu.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Makina Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "yl-tezli",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 20
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 65
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.75
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-05",
+            "date": "2027-01-04",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -610,7 +357,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 77.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -622,132 +368,6 @@
           },
           {
             "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Niyet mektubu",
-            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
-          },
-          {
-            "label": "Referans mektubu",
-            "count": 2
-          }
-        ],
-        "contact": {
-          "url": "https://www.metu.edu.tr"
-        },
-        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
-      }
-    },
-    {
-      "program": {
-        "name": "Makina Mühendisliği",
-        "institute": "Fen Bilimleri Enstitüsü",
-        "field": "muhendislik"
-      },
-      "degree": "doktora",
-      "language": "en",
-      "accepting": true,
-      "details": {
-        "quota": {
-          "main": 6,
-          "prep": 2
-        },
-        "ales": {
-          "required": true,
-          "options": [
-            {
-              "type": "SAY",
-              "min": 75
-            }
-          ],
-          "substitutes": [
-            {
-              "exam": "GRE",
-              "section": "Sayısal",
-              "min": 156
-            }
-          ]
-        },
-        "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
-        },
-        "language": {
-          "required": true,
-          "rules": [
-            {
-              "label": "İngilizce yeterlik",
-              "language": "İngilizce",
-              "options": [
-                {
-                  "exam": "YDS",
-                  "min": 75
-                },
-                {
-                  "exam": "YOKDIL",
-                  "min": 75
-                },
-                {
-                  "exam": "TOEFL",
-                  "min": 85
-                },
-                {
-                  "exam": "IELTS",
-                  "min": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
-        },
-        "exam": {
-          "interview": {
-            "date": "2027-01-05",
-            "time": "14.00",
-            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
-          }
-        },
-        "evaluation": {
-          "weights": [
-            {
-              "item": "ALES",
-              "percent": 50
-            },
-            {
-              "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Mülakat",
-              "percent": 20
-            }
-          ],
-          "passMark": 60,
-          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
-        },
-        "documents": [
-          {
-            "label": "Lisans diploması ya da mezuniyet belgesi"
-          },
-          {
-            "label": "Not dökümü (transkript)"
-          },
-          {
-            "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -834,7 +454,7 @@
         },
         "exam": {
           "interview": {
-            "date": "2027-01-03",
+            "date": "2027-01-02",
             "time": "10.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -855,7 +475,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 79,
+          "lastCutoff": 78,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -885,28 +505,28 @@
     },
     {
       "program": {
-        "name": "İktisat",
-        "institute": "Sosyal Bilimler Enstitüsü",
-        "field": "iktisadi-idari"
+        "name": "Endüstri Mühendisliği",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "muhendislik"
       },
-      "degree": "yl-tezli",
+      "degree": "doktora",
       "language": "en",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 23,
+          "main": 5,
           "prep": 2
         },
         "ales": {
           "required": true,
           "options": [
             {
-              "type": "EA",
-              "min": 70
+              "type": "SAY",
+              "min": 75
             },
             {
-              "type": "SAY",
-              "min": 70
+              "type": "EA",
+              "min": 75
             }
           ],
           "substitutes": [
@@ -918,7 +538,8 @@
           ]
         },
         "gpa": {
-          "min4": 2.75
+          "min4": 2.5,
+          "masterMin4": 3
         },
         "language": {
           "required": true,
@@ -948,14 +569,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-03",
+            "date": "2027-01-04",
             "time": "14.00",
-            "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
         "evaluation": {
@@ -966,7 +586,11 @@
             },
             {
               "item": "Lisans not ortalaması",
-              "percent": 30
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
             },
             {
               "item": "Mülakat",
@@ -985,6 +609,13 @@
           },
           {
             "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -1007,24 +638,23 @@
         "institute": "Sosyal Bilimler Enstitüsü",
         "field": "iktisadi-idari"
       },
-      "degree": "doktora",
+      "degree": "yl-tezli",
       "language": "en",
       "accepting": true,
       "details": {
         "quota": {
-          "main": 4,
-          "prep": 2
+          "main": 13
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "EA",
-              "min": 80
+              "min": 70
             },
             {
               "type": "SAY",
-              "min": 80
+              "min": 70
             }
           ],
           "substitutes": [
@@ -1036,8 +666,7 @@
           ]
         },
         "gpa": {
-          "min4": 2.5,
-          "masterMin4": 3
+          "min4": 3
         },
         "language": {
           "required": true,
@@ -1085,11 +714,7 @@
             },
             {
               "item": "Lisans not ortalaması",
-              "percent": 15
-            },
-            {
-              "item": "Yüksek lisans not ortalaması",
-              "percent": 15
+              "percent": 30
             },
             {
               "item": "Mülakat",
@@ -1097,7 +722,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 76,
+          "lastCutoff": 76.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1109,13 +734,6 @@
           },
           {
             "label": "ALES sonuç belgesi"
-          },
-          {
-            "label": "Yüksek lisans diploması ve not dökümü"
-          },
-          {
-            "label": "Araştırma önerisi",
-            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",
@@ -1143,14 +761,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 49
+          "main": 38
         },
         "ales": {
           "required": false,
           "note": "Tezsiz programlarda ALES istenmez."
         },
         "gpa": {
-          "min4": 3
+          "min4": 2.75
         },
         "language": {
           "required": true,
@@ -1180,8 +798,7 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "evaluation": {
           "weights": [
@@ -1209,7 +826,7 @@
           }
         ],
         "fee": {
-          "amount": 40000,
+          "amount": 32500,
           "currency": "TRY",
           "unit": "program"
         },
@@ -1230,7 +847,8 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 19
+          "main": 12,
+          "prep": 2
         },
         "ales": {
           "required": true,
@@ -1283,12 +901,11 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-03",
+            "date": "2027-01-02",
             "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -1309,7 +926,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 90.5,
+          "lastCutoff": 89.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1402,12 +1019,11 @@
           ]
         },
         "background": {
-          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
-          "anyField": false
+          "anyField": true
         },
         "exam": {
           "interview": {
-            "date": "2027-01-05",
+            "date": "2027-01-04",
             "time": "14.00",
             "place": "Sosyal Bilimler Enstitüsü, toplantı salonu"
           }
@@ -1432,6 +1048,7 @@
             }
           ],
           "passMark": 60,
+          "lastCutoff": 90,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1477,7 +1094,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 14,
+          "main": 15,
           "prep": 2
         },
         "ales": {
@@ -1501,7 +1118,7 @@
           ]
         },
         "gpa": {
-          "min4": 2.75
+          "min4": 3
         },
         "language": {
           "required": true,
@@ -1537,7 +1154,7 @@
         "exam": {
           "interview": {
             "date": "2027-01-02",
-            "time": "10.00",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -1557,7 +1174,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 81.5,
+          "lastCutoff": 79,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1596,8 +1213,7 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 6,
-          "prep": 2
+          "main": 5
         },
         "ales": {
           "required": true,
@@ -1651,13 +1267,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
           "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-05",
-            "time": "10.00",
+            "date": "2027-01-04",
+            "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
         },
@@ -1681,7 +1297,7 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 79,
+          "lastCutoff": 79.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1727,7 +1343,8 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 19
+          "main": 19,
+          "prep": 2
         },
         "ales": {
           "required": true,
@@ -1784,13 +1401,13 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
             "date": "2027-01-03",
-            "time": "14.00",
+            "time": "10.00",
             "place": "Enformatik Enstitüsü, toplantı salonu"
           }
         },
@@ -1810,7 +1427,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 76.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1849,15 +1465,14 @@
       "accepting": true,
       "details": {
         "quota": {
-          "main": 16,
-          "prep": 2
+          "main": 18
         },
         "ales": {
           "required": true,
           "options": [
             {
               "type": "SAY",
-              "min": 65
+              "min": 70
             }
           ],
           "substitutes": [
@@ -1899,12 +1514,12 @@
           ]
         },
         "background": {
-          "text": "Her lisans alanından başvurulabilir.",
-          "anyField": true
+          "text": "Alan dışından başvuranlar bilimsel hazırlık programına alınabilir.",
+          "anyField": false
         },
         "exam": {
           "interview": {
-            "date": "2027-01-02",
+            "date": "2027-01-03",
             "time": "14.00",
             "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
           }
@@ -1925,7 +1540,6 @@
             }
           ],
           "passMark": 60,
-          "lastCutoff": 73.5,
           "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
         },
         "documents": [
@@ -1937,6 +1551,131 @@
           },
           {
             "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Niyet mektubu",
+            "detail": "Neden bu programa başvurduğunu anlatan bir sayfalık yazı."
+          },
+          {
+            "label": "Referans mektubu",
+            "count": 2
+          }
+        ],
+        "contact": {
+          "url": "https://www.metu.edu.tr"
+        },
+        "notes": "ÖRNEK VERİ: Bu ilan deneme için uydurulmuştur, gerçek değildir."
+      }
+    },
+    {
+      "program": {
+        "name": "Fizik",
+        "institute": "Fen Bilimleri Enstitüsü",
+        "field": "fen"
+      },
+      "degree": "doktora",
+      "language": "en",
+      "accepting": true,
+      "details": {
+        "quota": {
+          "main": 10
+        },
+        "ales": {
+          "required": true,
+          "options": [
+            {
+              "type": "SAY",
+              "min": 80
+            }
+          ],
+          "substitutes": [
+            {
+              "exam": "GRE",
+              "section": "Sayısal",
+              "min": 156
+            }
+          ]
+        },
+        "gpa": {
+          "min4": 2.5,
+          "masterMin4": 3
+        },
+        "language": {
+          "required": true,
+          "rules": [
+            {
+              "label": "İngilizce yeterlik",
+              "language": "İngilizce",
+              "options": [
+                {
+                  "exam": "YDS",
+                  "min": 75
+                },
+                {
+                  "exam": "YOKDIL",
+                  "min": 75
+                },
+                {
+                  "exam": "TOEFL",
+                  "min": 85
+                },
+                {
+                  "exam": "IELTS",
+                  "min": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        "background": {
+          "anyField": true
+        },
+        "exam": {
+          "interview": {
+            "date": "2027-01-02",
+            "time": "10.00",
+            "place": "Fen Bilimleri Enstitüsü, toplantı salonu"
+          }
+        },
+        "evaluation": {
+          "weights": [
+            {
+              "item": "ALES",
+              "percent": 50
+            },
+            {
+              "item": "Lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Yüksek lisans not ortalaması",
+              "percent": 15
+            },
+            {
+              "item": "Mülakat",
+              "percent": 20
+            }
+          ],
+          "passMark": 60,
+          "lastCutoff": 74.5,
+          "note": "Mülakata girmeyen aday değerlendirmeye alınmaz."
+        },
+        "documents": [
+          {
+            "label": "Lisans diploması ya da mezuniyet belgesi"
+          },
+          {
+            "label": "Not dökümü (transkript)"
+          },
+          {
+            "label": "ALES sonuç belgesi"
+          },
+          {
+            "label": "Yüksek lisans diploması ve not dökümü"
+          },
+          {
+            "label": "Araştırma önerisi",
+            "detail": "En fazla 2 sayfa."
           },
           {
             "label": "Niyet mektubu",

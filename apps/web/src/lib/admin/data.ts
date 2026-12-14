@@ -45,6 +45,8 @@ export type CallOverview = {
   updated_at: string;
   listing_count: number;
   open_count: number;
+  /** Kapalı deneme için hazırlanmış örnek dönem ilanı. Eski veritabanında (0005 öncesi) yoktur. */
+  sample?: boolean;
 };
 export type Listing = DerivedColumns & {
   id: string;
@@ -86,7 +88,7 @@ export type ImportLog = { id: string; created_at: string; file_name: string | nu
 const UNIVERSITY = "id, slug, name, short_name, city, kind, website, updated_at";
 const PROGRAM = "id, university_id, slug, name, institute, field, url";
 const CALL =
-  "id, university_id, institute, academic_year, semester, title, application_start, application_end, timeline, notes, apply_url, source_url, source_checked_on, status, published_at, updated_at";
+  "id, university_id, institute, academic_year, semester, title, application_start, application_end, timeline, notes, apply_url, source_url, source_checked_on, sample, status, published_at, updated_at";
 const LISTING =
   "id, university_id, call_id, program_id, degree, mode, language, accepting, hidden, application_end, quota_total, ales_required, ales_say_min, ales_soz_min, ales_ea_min, gpa_min4, gpa_min100, lang_required, yds_min, details, source_url, updated_at";
 const RULE = "id, university_id, institute, degree, details, notes, source_url";
@@ -132,9 +134,9 @@ export function errorMessage(error: unknown, duplicate = "Aynı kayıt zaten var
   return fallback;
 }
 
-type Result<T> = { data: T | null; error: Failure | null };
+export type Result<T> = { data: T | null; error: Failure | null };
 
-async function unwrap<T>(request: PromiseLike<Result<T>>): Promise<T | null> {
+export async function unwrap<T>(request: PromiseLike<Result<T>>): Promise<T | null> {
   let result: Result<T>;
   try {
     result = await request;
@@ -149,7 +151,7 @@ async function unwrap<T>(request: PromiseLike<Result<T>>): Promise<T | null> {
 const PAGE = 1000;
 
 /** Supabase bir istekte en çok 1000 satır döner; hepsini almak için sayfa sayfa okur. */
-async function all<T>(page: (from: number, to: number) => PromiseLike<Result<T[]>>): Promise<T[]> {
+export async function all<T>(page: (from: number, to: number) => PromiseLike<Result<T[]>>): Promise<T[]> {
   const rows: T[] = [];
   for (let from = 0; ; from += PAGE) {
     const chunk = (await unwrap(page(from, from + PAGE - 1))) ?? [];
@@ -315,4 +317,48 @@ export async function deleteRule(id: string): Promise<void> {
 /** Denetlenmiş bir içe aktarma belgesini tek işlemde kaydeder (veritabanındaki admin_import fonksiyonu). */
 export function runImport(payload: ImportPayload, fileName: string | null): Promise<ImportSummary> {
   return one(db().rpc("admin_import", { payload, file_name: fileName }) as PromiseLike<Result<ImportSummary>>);
+}
+
+/* ------------------------------------------------------------------ kapalı deneme */
+
+export type InviteCode = {
+  code: string;
+  note: string | null;
+  max_uses: number | null;
+  used_count: number;
+  expires_at: string | null;
+  active: boolean;
+  created_at: string;
+};
+
+const INVITE = "code, note, max_uses, used_count, expires_at, active, created_at";
+
+export function listInvites(): Promise<InviteCode[]> {
+  return all((from, to) => db().from("invite_codes").select(INVITE).order("created_at", { ascending: false }).order("code").range(from, to).returns<InviteCode[]>());
+}
+
+export function insertInvite(row: { code: string; note: string | null; max_uses: number | null; expires_at: string | null }): Promise<InviteCode> {
+  return one(db().from("invite_codes").insert(row).select(INVITE).maybeSingle<InviteCode>());
+}
+
+export function updateInvite(code: string, patch: Partial<Pick<InviteCode, "note" | "max_uses" | "expires_at" | "active">>): Promise<InviteCode> {
+  return one(db().from("invite_codes").update(patch).eq("code", code).select(INVITE).maybeSingle<InviteCode>());
+}
+
+export async function deleteInvite(code: string): Promise<void> {
+  await one(db().from("invite_codes").delete().eq("code", code).select("code").maybeSingle<{ code: string }>());
+}
+
+export async function getClosedBeta(): Promise<boolean> {
+  const row = await unwrap(db().from("app_settings").select("closed_beta").maybeSingle<{ closed_beta: boolean }>());
+  return row?.closed_beta ?? true;
+}
+
+export async function setClosedBeta(closed: boolean): Promise<void> {
+  await one(db().from("app_settings").update({ closed_beta: closed }).eq("id", true).select("closed_beta").maybeSingle<{ closed_beta: boolean }>());
+}
+
+/** Örnek dönem ilanlarını ilanlarıyla, yalnızca onların kullandığı programlarla ve boşalan üniversitelerle siler. */
+export function deleteSampleData(): Promise<{ calls: number; programs: number; universities: number }> {
+  return one(db().rpc("admin_delete_sample_data") as PromiseLike<Result<{ calls: number; programs: number; universities: number }>>);
 }

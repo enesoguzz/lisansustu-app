@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
@@ -196,6 +197,16 @@ export function Account() {
         <FormInfo message={info} />
         <SubmitButton pending={pending}>{incomplete ? "Hesabımı tamamla" : "Kaydet"}</SubmitButton>
       </Form>
+      {!incomplete && (
+        <nav aria-label="Hesap kısayolları" className="mt-6 grid grid-cols-2 gap-3 border-t-2 border-navy-soft pt-6">
+          <Link href="/puanlarim" className="btn btn-outline text-sm">
+            Puanlarım
+          </Link>
+          <Link href="/programlar" className="btn btn-outline text-sm">
+            Programlar
+          </Link>
+        </nav>
+      )}
       <button onClick={signOut} className="btn btn-outline mt-4 w-full">
         Çıkış yap
       </button>
