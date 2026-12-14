@@ -3,7 +3,7 @@
 //
 // Çalıştırma (apps/web içinde): pnpm e2e (bütün takımlar) ya da yalnızca bu takım için node e2e/uyelik.cjs
 // Ortak düzen (derleme, sahte Supabase, yardımcılar): e2e/harness.cjs
-const { BASE, WAIT, check, section, eventually, kit, openBrowser, main } = require('./harness.cjs');
+const { BASE, WAIT, INVITE, check, section, eventually, kit, openBrowser, main } = require('./harness.cjs');
 const { settings, users, mailsTo, requestLog, unexpectedRequests, tokensFor, addMember, sql } = require('./mock-supabase.cjs');
 
 const stamp = Date.now();
@@ -72,6 +72,9 @@ async function checks() {
   await section('3', async () => {
     await L('Okuduğun ya da mezun olduğun üniversite').fill('Deneme Üniversitesi');
     await p.getByRole('checkbox').check();
+    await submit();
+    check('davet kodu yazılmadan kayıt yapılmaz', /davet kodu gerekiyor/.test(await K.alert()), await K.alert());
+    await L('Davet kodu').fill(INVITE.toLowerCase());
     await submit();
     check('kayıttan sonra "E-postanı kontrol et" adımı açılır', await K.heading('E-postanı kontrol et'));
     check('e-posta küçük harfle ve kırpılmış gösterilir', (await K.main()).includes(MAIL_A + ' adresine bir doğrulama linki gönderdik'), await K.main());
@@ -610,6 +613,7 @@ async function checks() {
     await F.L('E-posta').fill('şule@example.com');
     await F.L('Şifre', { exact: true }).fill('a'.repeat(73));
     await F.L('Telefon').fill('+90 0532 111 22 33');
+    await F.L('Davet kodu').fill(INVITE);
     await f.getByRole('checkbox').check();
     await create.click();
     check('e-postada Türkçe harf için ayrı uyarı', (await F.alert()) === 'E-posta adresinde Türkçe harf (ç, ğ, ı, ö, ş, ü) olamaz.', await F.alert());

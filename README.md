@@ -16,7 +16,14 @@ Yüksek lisans ve doktora başvurularını tek yerde toplayan, kabul ihtimalini 
 pnpm install
 pnpm dev      # http://localhost:3000
 pnpm build
+pnpm test     # ortak kod ve veritabanı testleri
+pnpm e2e      # uçtan uca testler (sahte Supabase ile)
+pnpm --filter web demo   # siteyi örnek verilerle yerelde aç (bkz. data/ornek/README.md)
 ```
+
+## Mobil uygulama için
+
+İş mantığı (`packages/core`) tarayıcıya ya da Next.js'e bağlı değildir: şart denetimi, kabul tahmini, tarih ve metin yardımcıları mobil uygulamada aynen kullanılabilir. Veriye erişim Supabase üzerinden ve veritabanındaki erişim kurallarıyla korunur; mobil uygulama aynı tabloları ve görünümleri (`listing_overview`) aynı oturumla okur.
 
 ## Denetimler
 

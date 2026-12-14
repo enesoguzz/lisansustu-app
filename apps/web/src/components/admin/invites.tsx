@@ -2,7 +2,20 @@
 
 import { useState } from "react";
 import { formatDate, formatDateTime } from "@lisansustu/core";
-import { deleteInvite, deleteSampleData, errorMessage, getClosedBeta, insertInvite, listCallOverviews, listInvites, setClosedBeta, updateInvite, type InviteCode } from "@/lib/admin/data";
+import {
+  deleteInvite,
+  deleteSampleData,
+  errorMessage,
+  getClosedBeta,
+  insertInvite,
+  listCallOverviews,
+  listFeedback,
+  listInvites,
+  markFeedback,
+  setClosedBeta,
+  updateInvite,
+  type InviteCode,
+} from "@/lib/admin/data";
 import { useLoad } from "@/lib/admin/use-load";
 import { Badge, ConfirmButton, Empty, Loading, Notice, PageTitle, Panel } from "./ui";
 
@@ -24,8 +37,8 @@ function inviteState(invite: InviteCode, now: number): { label: string; tone: "o
 
 export function InvitesPage() {
   const { data, error, loading, reload } = useLoad("davetler", async () => {
-    const [invites, closed, calls] = await Promise.all([listInvites(), getClosedBeta(), listCallOverviews()]);
-    return { invites, closed, sampleCalls: calls.filter((c) => c.sample) };
+    const [invites, closed, calls, feedback] = await Promise.all([listInvites(), getClosedBeta(), listCallOverviews(), listFeedback()]);
+    return { invites, closed, sampleCalls: calls.filter((c) => c.sample), feedback };
   });
   const [now] = useState(() => Date.now());
   const [message, setMessage] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
@@ -71,7 +84,7 @@ export function InvitesPage() {
                 <ConfirmButton
                   label="Kapalı denemeye geri dön"
                   question="İlanları yalnızca davetliler görecek. Emin misin?"
-                  confirmLabel="Kapat"
+                  confirmLabel="Davetlilere kapat"
                   onConfirm={() => act(() => setClosedBeta(true), "Kapalı deneme yeniden açıldı.")}
                 />
               )}
@@ -121,6 +134,29 @@ export function InvitesPage() {
                     </li>
                   );
                 })}
+              </ul>
+            )}
+          </Panel>
+
+          <Panel title={`Geri bildirimler${data.feedback.some((f) => !f.handled) ? ` (${data.feedback.filter((f) => !f.handled).length} yeni)` : ""}`}>
+            {data.feedback.length === 0 ? (
+              <Empty>Henüz mesaj yok. İletişim sayfasından gelen mesajlar burada görünür.</Empty>
+            ) : (
+              <ul className="divide-y-2 divide-navy-soft">
+                {data.feedback.map((f) => (
+                  <li key={f.id} className={f.handled ? "py-3 opacity-60" : "py-3"}>
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-sm font-bold text-navy-muted">
+                      <span>
+                        {formatDateTime(f.created_at)}
+                        {f.email ? ` · ${f.email}` : ""}
+                      </span>
+                      <button type="button" className="text-xs font-extrabold underline" onClick={() => act(() => markFeedback(f.id, !f.handled), f.handled ? "Yeni olarak işaretlendi." : "İlgilenildi olarak işaretlendi.")}>
+                        {f.handled ? "Yeni olarak işaretle" : "İlgilenildi"}
+                      </button>
+                    </div>
+                    <p className="mt-1 whitespace-pre-line font-semibold text-navy">{f.message}</p>
+                  </li>
+                ))}
               </ul>
             )}
           </Panel>

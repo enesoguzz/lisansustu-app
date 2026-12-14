@@ -362,3 +362,13 @@ export async function setClosedBeta(closed: boolean): Promise<void> {
 export function deleteSampleData(): Promise<{ calls: number; programs: number; universities: number }> {
   return one(db().rpc("admin_delete_sample_data") as PromiseLike<Result<{ calls: number; programs: number; universities: number }>>);
 }
+
+export type Feedback = { id: string; created_at: string; email: string | null; message: string; page: string | null; handled: boolean };
+
+export function listFeedback(): Promise<Feedback[]> {
+  return all((from, to) => db().from("feedback").select("id, created_at, email, message, page, handled").order("created_at", { ascending: false }).range(from, to).returns<Feedback[]>());
+}
+
+export function markFeedback(id: string, handled: boolean): Promise<Feedback> {
+  return one(db().from("feedback").update({ handled }).eq("id", id).select("id, created_at, email, message, page, handled").maybeSingle<Feedback>());
+}

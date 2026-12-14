@@ -7,40 +7,15 @@
 //   Üye:      uye@ornek.com / deneme1234 (davetli, puanları girilmiş)
 //   Davet kodu: DENEME-2026
 const { spawn } = require('child_process');
-const fs = require('fs');
 const path = require('path');
-const { registerHooks } = require('module');
 const { startMock, settings, addMember, users, sql } = require('./mock-supabase.cjs');
-
-// packages/core uzantısız içe aktarma kullanır ("./catalog"); Node'un doğrudan yükleyebilmesi için ".ts" denenir.
-registerHooks({
-  resolve(specifier, context, next) {
-    try {
-      return next(specifier, context);
-    } catch (error) {
-      if (specifier.startsWith('.') && !specifier.endsWith('.ts')) return next(specifier + '.ts', context);
-      throw error;
-    }
-  },
-});
+const { loadSamples } = require('./ornek.cjs');
 
 const SITE_PORT = Number(process.env.PORT || 3000);
 const MOCK_PORT = 54321;
 const WEB_DIR = path.join(__dirname, '..');
-const DATA_DIR = path.join(__dirname, '../../../data/ornek');
-
-/** Yönetici adına içe aktarır: admin_import, isteği yapanın yönetici olmasını ister. */
-async function asAdmin(adminId, text, params) {
-  await sql("select set_config('request.jwt.claims', $1, false)", [JSON.stringify({ sub: adminId, role: 'authenticated' })]);
-  try {
-    return await sql(text, params);
-  } finally {
-    await sql("select set_config('request.jwt.claims', '', false)");
-  }
-}
 
 async function seed() {
-  const { parseImportText } = await import('../../../packages/core/src/index.ts');
   await addMember({ email: 'yonetici@ornek.com', password: 'deneme1234', name: 'Deneme Yönetici', admin: true });
   await addMember({ email: 'uye@ornek.com', password: 'deneme1234', name: 'Deneme Üye' });
   const admin = users.get('yonetici@ornek.com');
@@ -52,18 +27,7 @@ async function seed() {
     JSON.stringify({ ales: { SAY: 81.5, EA: 77 }, gpa4: 3.12, languages: [{ exam: 'YDS', score: 72.5 }], field: 'muhendislik' }),
   ]);
 
-  let count = 0;
-  for (const file of fs.readdirSync(DATA_DIR).filter((f) => f.endsWith('.json'))) {
-    const { payloads, issues } = parseImportText(fs.readFileSync(path.join(DATA_DIR, file), 'utf8'), new Date());
-    const errors = issues.filter((i) => i.level === 'error');
-    if (errors.length) throw new Error(`${file}: ${JSON.stringify(errors)}`);
-    for (const payload of payloads) {
-      await asAdmin(admin.id, 'select public.admin_import($1::jsonb, $2)', [JSON.stringify(payload), file]);
-      count += payload.listings.length;
-    }
-  }
-  await sql("update public.calls set status = 'yayinda'");
-  return count;
+  return loadSamples(admin.id);
 }
 
 async function main() {

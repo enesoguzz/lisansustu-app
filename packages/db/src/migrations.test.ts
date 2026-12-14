@@ -42,6 +42,7 @@ describe("kurulum", () => {
     expect(tables.map((t) => t.tablename)).toEqual([
       "app_settings",
       "calls",
+      "feedback",
       "imports",
       "invite_codes",
       "listings",

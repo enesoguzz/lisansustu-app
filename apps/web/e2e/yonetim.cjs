@@ -53,6 +53,8 @@ async function checks() {
     await button(yes).click();
   };
 
+  // Bu takım ziyaretçinin gördüklerini de dener: sitenin herkese açık hâlinde çalışır. Kapalı deneme ayrı takımda (deneme.cjs).
+  await sql('update public.app_settings set closed_beta = false');
   await addMember({ email: ADMIN, password: PW, name: 'Yönetici Deneme', admin: true });
   await addMember({ email: MEMBER, password: PW, name: 'Üye Deneme' });
 

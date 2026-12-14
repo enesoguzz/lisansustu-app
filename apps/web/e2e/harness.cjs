@@ -8,7 +8,7 @@
 const { spawn, spawnSync } = require('child_process');
 const path = require('path');
 const { chromium } = require('playwright');
-const { startMock, settings } = require('./mock-supabase.cjs');
+const { startMock, settings, sql } = require('./mock-supabase.cjs');
 
 const SITE_PORT = 3123;
 const MOCK_PORT = 54321;
@@ -21,6 +21,8 @@ const env = {
   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_yerel_deneme',
 };
 const WAIT = { timeout: 8000 };
+/** Kapalı deneme: kayıt formunda yazılan davet kodu. Sahte sunucu açılınca veritabanına eklenir. */
+const INVITE = 'E2E-DAVET';
 
 const out = [];
 let failed = 0;
@@ -88,6 +90,7 @@ function kit(p) {
       await L('Şifre', { exact: true }).fill(password);
       await L('Telefon').fill(phone);
       await L('Okuduğun ya da mezun olduğun üniversite').fill(school);
+      await L('Davet kodu').fill(INVITE);
       await p.getByRole('checkbox').check();
       await p.getByRole('button', { name: 'Hesap oluştur' }).click();
       return k.heading('E-postanı kontrol et');
@@ -153,6 +156,7 @@ async function main(suites) {
   if (build.status !== 0) throw new Error('Derleme başarısız.');
   settings.siteUrl = BASE;
   const mock = await startMock(MOCK_PORT);
+  await sql('insert into public.invite_codes (code) values ($1)', [INVITE]);
   const site = spawn('pnpm', ['exec', 'next', 'start', '-p', String(SITE_PORT)], { cwd: WEB_DIR, env, stdio: 'ignore', detached: true });
   let crashed = null;
   const stop = () => {
@@ -185,4 +189,4 @@ async function main(suites) {
   process.exit(failed ? 1 : 0);
 }
 
-module.exports = { BASE, MOCK, WAIT, check, section, eventually, kit, openBrowser, main };
+module.exports = { BASE, MOCK, WAIT, INVITE, check, section, eventually, kit, openBrowser, main };

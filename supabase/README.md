@@ -12,6 +12,7 @@ Veritabanı ve üyelik Supabase üzerinde çalışır (proje: `lisansustu-app`, 
 | `0002_profile_limits.sql` | Ad, telefon ve okul alanlarına sunucu tarafı sınırları | Çalıştırıldı |
 | `0003_kvkk_consent.sql` | KVKK Aydınlatma Metni onayının zamanı, kayıtta ve ilk girişte yazılması, sonradan değiştirilememesi | Çalıştırıldı |
 | `0004_listings.sql` | Üniversiteler, programlar, dönem ilanları, ilanlar, genel kurallar, içe aktarma kayıtları; yönetici yetkisi ve dosyadan içe aktarma fonksiyonu | **Henüz çalıştırılmadı** |
+| `0005_closed_beta.sql` | Kapalı deneme: davet kodları, site ayarı (`app_settings.closed_beta`), örnek veri işareti, ziyaretçi ilan görünümü (`listing_overview`), üyenin puanları (`profiles.academic`), geri bildirim tablosu | **Henüz çalıştırılmadı** (0004'ten sonra) |
 
 Projede iki güvenlik ayarı proje oluşturulurken şöyle seçildi:
 
@@ -31,7 +32,15 @@ where id = (select id from auth.users where email = 'YONETICI_E_POSTASI');
 
 Yetkiyi geri almak için aynı sorgu `'user'` değeriyle çalıştırılır. E-posta adresi depoya yazılmaz.
 
-Yayındaki dönem ilanlarını ve ilanlarını herkes okur. Taslakları görmek ve her türlü yazma işlemi yalnızca yöneticiye açıktır; bunu veritabanındaki erişim kuralları sağlar, sitenin sayfayı gizlemesine güvenilmez. Üniversite, program ve genel kural kayıtlarının taslak durumu yoktur, kaydedildikleri anda okunabilir.
+### Kapalı deneme
+
+`0005` çalıştırıldığında site kapalı deneme modunda açılır: yayındaki ilanları yalnızca davet koduyla katılan üyeler ve yöneticiler görür. Davet kodları, siteyi herkese açma düğmesi, gelen geri bildirimler ve örnek verileri silme düğmesi panelde **Kapalı deneme** sekmesindedir.
+
+- Kayıt formunda davet kodu istenir; kod hesap açılırken veritabanında kullanılır (`handle_new_user`).
+- Google ile gelen ya da kodu sonradan giren üyeye Programlar sayfasında kod sorulur (`redeem_invite`).
+- İlk davet kodu panelden oluşturulur. Panel açılmadan önce gerekirse SQL Editor'dan: `insert into public.invite_codes (code, note) values ('DENEME-2026', 'İlk davetliler');`
+
+Site herkese açıldığında (panelde "Siteyi herkese aç") yayındaki dönem ilanlarını ve ilanlarını herkes okur. Taslakları görmek ve her türlü yazma işlemi yalnızca yöneticiye açıktır; bunu veritabanındaki erişim kuralları sağlar, sitenin sayfayı gizlemesine güvenilmez. Üniversite, program ve genel kural kayıtlarının taslak durumu yoktur, kaydedildikleri anda okunabilir.
 
 ## 2. Üyelik ayarları
 

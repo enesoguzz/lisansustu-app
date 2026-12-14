@@ -148,3 +148,25 @@ describe("örnek veri", () => {
     expect(rows.every((r) => r.sample === false)).toBe(true);
   });
 });
+
+describe("geri bildirim", () => {
+  let db: TestDb;
+  beforeAll(async () => {
+    db = await createTestDb();
+  });
+  afterAll(() => db.close());
+
+  it("ziyaretçi ve üye yazar, okuyamaz; yönetici okur", async () => {
+    const member = await db.createUser();
+    const admin = await db.createUser({ admin: true });
+    await db.as("anon", (tx) => tx.query("insert into public.feedback (email, message) values ('a@example.com', 'Merhaba, bir sorun var.')"));
+    await db.as(member, (tx) => tx.query("insert into public.feedback (message, page) values ('Puanlarım sayfası güzel.', '/puanlarim')"));
+    await expect(db.as(member, (tx) => tx.query("select * from public.feedback"))).resolves.toMatchObject({ rows: [] });
+    await expect(db.as("anon", (tx) => tx.query("select * from public.feedback"))).rejects.toThrow(/permission denied/);
+    await expect(db.as(member, (tx) => tx.query(`insert into public.feedback (user_id, message) values ('${admin.id}', 'Başkası adına')`))).rejects.toThrow(/permission denied/);
+    const rows = await db.as(admin, async (tx) => (await tx.query<{ user_id: string | null }>("select user_id from public.feedback order by created_at")).rows);
+    expect(rows).toHaveLength(2);
+    expect(rows.filter((r) => r.user_id === member.id)).toHaveLength(1);
+    await expect(db.as("anon", (tx) => tx.query("insert into public.feedback (message) values ('kısa')"))).rejects.toThrow(/check constraint/);
+  });
+});

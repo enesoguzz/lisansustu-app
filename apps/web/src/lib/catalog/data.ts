@@ -140,3 +140,10 @@ export async function isClosedBeta(): Promise<boolean> {
     return true;
   }
 }
+
+/* ------------------------------------------------------------------ geri bildirim */
+
+/** İletişim formu. Gönderen mesajı geri okuyamaz (yalnızca yönetici okur), bu yüzden satır istenmez. */
+export async function sendFeedback(row: { email: string | null; message: string; page: string | null }): Promise<void> {
+  await unwrap(db().from("feedback").insert(row) as unknown as PromiseLike<Result<null>>);
+}

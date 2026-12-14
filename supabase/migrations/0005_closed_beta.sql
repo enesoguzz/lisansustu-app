@@ -337,6 +337,36 @@ alter table public.profiles
 
 grant update (academic) on public.profiles to authenticated;
 
+-- ---------------------------------------------------------------- geri bildirim
+
+-- İletişim sayfasından gelen mesajlar. Herkes yazabilir; yalnızca yönetici okur.
+create table public.feedback (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  user_id uuid default auth.uid() references auth.users (id) on delete set null,
+  email text check (char_length(email) <= 200),
+  message text not null check (char_length(btrim(message)) between 5 and 4000),
+  page text check (char_length(page) <= 300),
+  handled boolean not null default false
+);
+
+alter table public.feedback enable row level security;
+
+-- Yazan kişi kendini başkası gibi gösteremez: üye kendi kimliğiyle, ziyaretçi kimliksiz yazar.
+create policy "Herkes geri bildirim gönderir"
+  on public.feedback for insert to anon, authenticated
+  with check (user_id is not distinct from (select auth.uid()) and not handled);
+create policy "Yönetici geri bildirimleri görür"
+  on public.feedback for select to authenticated using ((select public.is_admin()));
+create policy "Yönetici geri bildirimi işaretler"
+  on public.feedback for update to authenticated
+  using ((select public.is_admin())) with check ((select public.is_admin()));
+
+revoke all on public.feedback from anon, authenticated;
+grant insert (email, message, page) on public.feedback to anon, authenticated;
+grant select on public.feedback to authenticated;
+grant update (handled) on public.feedback to authenticated;
+
 -- ---------------------------------------------------------------- içe aktarma: örnek veri işareti
 
 create or replace function public.admin_import(payload jsonb, file_name text default null)
