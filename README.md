@@ -24,7 +24,7 @@ pnpm --filter web demo   # siteyi örnek verilerle yerelde aç (bkz. data/ornek/
 
 ## Kamu ilanları
 
-`/kamu-ilanlari` sayfası Kariyer Kapısı'nın resmî RSS yayınını (https://kariyerkapisi.gov.tr/RSS) gösterir. Yayını sitenin sunucusu okur (`apps/web/src/app/api/kamu-ilanlari`), yanıtı en çok bir saat saklar; veritabanına ilan yazılmaz. Yayındaki `pubDate` başvurunun başladığı tarihtir (gelecekte olabilir); son başvuru tarihi yoktur, ziyaretçi ilanın resmî sayfasına yönlendirilir. Sayfa, kapalı deneme açıkken de herkese açıktır. İlan metni kopyalanmaz: yalnızca başlık, kurum, tür ve tarih gösterilir, her ilanda kaynak yazar.
+`/kamu-ilanlari` sayfası Kariyer Kapısı'nın resmî RSS yayınını (https://kariyerkapisi.gov.tr/RSS) gösterir. Yayını sitenin sunucusu okur (`apps/web/src/app/api/kamu-ilanlari`), yanıtı en çok bir saat saklar; veritabanına ilan yazılmaz. Yayındaki `pubDate` başvurunun başladığı tarihtir (gelecekte olabilir); son başvuru tarihi yoktur, ziyaretçi ilanın resmî sayfasına yönlendirilir. Sayfa, kapalı deneme açıkken de herkese açıktır. İlan metni kopyalanmaz: yalnızca başlık, kurum, tür ve tarih gösterilir, her ilanda kaynak yazar. Adayın girdiği öğrenim, alan ve KPSS bilgisi yalnızca tarayıcıda saklanır; eşleştirme (`packages/core/src/public-job-match.ts`) başlığa ve ilan türüne bakar, şartı anlaşılmayan ilanı gizlemez.
 
 ## Mobil uygulama için
 
