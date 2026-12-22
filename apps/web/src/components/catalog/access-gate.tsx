@@ -10,8 +10,9 @@ import { NOT_READY_MESSAGE, SUPABASE_CONFIGURED } from "@/lib/supabase/config";
 /**
  * Kapalı deneme kapısı: ilanları yalnızca davetli üyeler ve yöneticiler görür.
  * Bu yalnızca görünümdür; veriyi asıl koruyan veritabanındaki erişim kurallarıdır (has_access).
+ * `membersOnly`: site herkese açılsa da sayfayı yalnızca davetli üyeler görür.
  */
-export function AccessGate({ children }: { children: React.ReactNode }) {
+export function AccessGate({ children, membersOnly = false }: { children: React.ReactNode; membersOnly?: boolean }) {
   const { user, roleLoading, betaMember } = useAuth();
   const [closed, setClosed] = useState<boolean | null>(SUPABASE_CONFIGURED ? null : true);
 
@@ -34,7 +35,7 @@ export function AccessGate({ children }: { children: React.ReactNode }) {
       </div>
     );
   }
-  if (!closed || betaMember) return <>{children}</>;
+  if ((!closed && !membersOnly) || betaMember) return <>{children}</>;
   if (!user) {
     return (
       <GateCard
