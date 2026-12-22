@@ -12,3 +12,4 @@ export * from "./prediction";
 export * from "./study/index";
 export * from "./public-jobs";
 export * from "./public-job-match";
+export * from "./public-job-requirements";
