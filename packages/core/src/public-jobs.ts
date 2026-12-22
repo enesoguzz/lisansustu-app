@@ -2,6 +2,7 @@
  * Kamu işe alım ilanları: Kariyer Kapısı'nın resmî RSS yayınını okur (https://kariyerkapisi.gov.tr/RSS).
  * Yayında son başvuru tarihi yoktur; tarih için ziyaretçi ilanın resmî sayfasına yönlendirilir.
  */
+import type { JobRequirements } from "./public-job-requirements";
 import { squish } from "./text";
 
 export type PublicJob = {
@@ -16,6 +17,8 @@ export type PublicJob = {
   logo: string | null;
   /** Başvuruların başladığı an. Yayının pubDate alanı budur; ilan önceden duyurulduğunda gelecekte olabilir. */
   startsAt: string | null;
+  /** Elle girilen şartlar. Yayında yoktur, sunucu ekler; girilmemişse alan bulunmaz. */
+  requirements?: JobRequirements;
 };
 
 const OFFICIAL_ORIGIN = "https://kariyerkapisi.gov.tr";
