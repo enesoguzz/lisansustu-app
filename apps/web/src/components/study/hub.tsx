@@ -39,10 +39,10 @@ export function StudyHub({ lists }: { lists: HubList[] }) {
 
   return (
     <>
-      <ExamSection title="YDS" text="Kelime bilgisi sınavın her bölümünde işine yarar. Bir liste seç, istediğin yöntemle çalış.">
+      <ExamSection id="yds" title="YDS" text="Kelime bilgisi sınavın her bölümünde işine yarar. Bir liste seç, istediğin yöntemle çalış.">
         {cards("YDS")}
       </ExamSection>
-      <ExamSection title="ALES" text="Sayısalda problem çöz, sözelde sözcük dağarcığını genişlet.">
+      <ExamSection id="ales" title="ALES" text="Sayısalda problem çöz, sözelde sözcük dağarcığını genişlet.">
         <Link href="/calis/sayisal" className={CARD}>
           <span className="flex items-start justify-between gap-3">
             <span className="text-xl font-black text-navy">Sayısal: problemler</span>
@@ -60,9 +60,9 @@ export function StudyHub({ lists }: { lists: HubList[] }) {
   );
 }
 
-function ExamSection({ title, text, children }: { title: string; text: string; children: React.ReactNode }) {
+function ExamSection({ id, title, text, children }: { id: string; title: string; text: string; children: React.ReactNode }) {
   return (
-    <section className="mt-10">
+    <section id={id} className="mt-10 scroll-mt-24">
       <h2 className="text-2xl font-black text-navy md:text-3xl">{title}</h2>
       <p className="mt-1 font-semibold text-navy-muted">{text}</p>
       <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{children}</div>

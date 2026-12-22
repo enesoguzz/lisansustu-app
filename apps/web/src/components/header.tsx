@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import clsx from "clsx";
 import { Logo } from "./logo";
-import { NAV } from "@/lib/site";
+import { DesktopNav, MobileNav } from "./nav-menu";
 import { useAuth } from "./auth/auth-provider";
 
 export function Header() {
@@ -31,15 +31,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Logo />
         <nav className="hidden items-center gap-6 lg:flex xl:gap-8" aria-label="Ana menü">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="whitespace-nowrap font-bold text-navy-muted transition-colors hover:text-navy"
-            >
-              {item.label}
-            </Link>
-          ))}
+          <DesktopNav />
         </nav>
         <div className={clsx("hidden items-center gap-3 transition-opacity lg:flex", loading && "invisible opacity-0")}>
           {user ? (
@@ -79,20 +71,12 @@ export function Header() {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden border-t-2 border-navy-soft bg-white lg:hidden"
+            // Sayfanın üstünde açılır: kapanırken içeriği kaydırmaz, sayfa içi bağlantılar doğru yere gider.
+            className="absolute inset-x-0 top-full overflow-hidden border-y-2 border-navy-soft bg-white lg:hidden"
             aria-label="Mobil menü"
           >
-            <div className="flex flex-col gap-1 px-4 py-4">
-              {NAV.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setOpen(false)}
-                  className="rounded-xl px-3 py-3 text-lg font-bold text-navy hover:bg-navy-soft"
-                >
-                  {item.label}
-                </Link>
-              ))}
+            <div className="flex max-h-[calc(100dvh-4.5rem)] flex-col gap-1 overflow-y-auto px-4 py-4">
+              <MobileNav onNavigate={() => setOpen(false)} />
               {user ? (
                 <div className="mt-3 grid gap-3">
                   {isAdmin && (

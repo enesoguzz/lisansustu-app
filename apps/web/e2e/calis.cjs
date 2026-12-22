@@ -160,7 +160,7 @@ async function checks() {
       await d.goto(BASE + '/calis');
       const header = await d.evaluate(() => ({
         overflow: document.documentElement.scrollWidth > window.innerWidth,
-        wrapped: document.querySelector('header nav').offsetHeight > 30,
+        wrapped: document.querySelector('header nav').offsetHeight > 45, // tek satır, başlıkların dolgusuyla 40 piksel
       }));
       check(`${width} piksel genişlikte menü taşmaz`, !header.overflow && !header.wrapped, JSON.stringify(header));
     }

@@ -8,7 +8,7 @@
     "academic_year": 2026,
     "semester": "bahar",
     "application_start": "2026-12-14T10:00:00+03:00",
-    "application_end": "2026-12-21T17:00:00+03:00",
+    "application_end": "2096-12-21T17:00:00+03:00",
     "timeline": [{ "label": "Bilim sınavı", "date": "2026-12-25", "endDate": "2026-12-29" }, { "label": "Kayıt", "date": "2027-01-11" }],
     "source_url": "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/Tum",
     "source_checked_on": "2026-11-28"

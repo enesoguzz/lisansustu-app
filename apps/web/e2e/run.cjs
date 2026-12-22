@@ -5,4 +5,5 @@ require('./harness.cjs').main([
   require('./deneme.cjs'),
   require('./calis.cjs'),
   require('./kamu.cjs'),
+  require('./menu.cjs'),
 ]);

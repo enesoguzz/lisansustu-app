@@ -147,7 +147,7 @@ async function checks() {
   await section('yönetim 4', async () => {
     await rows().first().waitFor(WAIT);
     const text = await mainText();
-    check('dönem ilanı taslak görünür', text.includes('Taslak') && text.includes('14 Aralık 2026 10.00 - 21 Aralık 2026 17.00') && text.includes('Bilim sınavı: 25 Aralık 2026 - 29 Aralık 2026'), text.slice(0, 500));
+    check('dönem ilanı taslak görünür', text.includes('Taslak') && text.includes('14 Aralık 2026 10.00 - 21 Aralık 2096 17.00') && text.includes('Bilim sınavı: 25 Aralık 2026 - 29 Aralık 2026'), text.slice(0, 500));
     check('tabloda 4 ilan', (await rows().count()) === 4 && text.includes('4 / 4 ilan'));
 
     await button('Uyarısı olanlar').click();

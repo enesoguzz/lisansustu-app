@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./logo";
-import { NAV, SITE } from "@/lib/site";
+import { NAV_LINKS, SITE } from "@/lib/site";
 import { Year } from "./year";
 
 const LEGAL = [
@@ -19,7 +19,7 @@ export function Footer() {
           </div>
           <p className="max-w-sm text-white/70">{SITE.tagline}. Yüksek lisans ve doktora yolculuğunda yanındayız.</p>
         </div>
-        <FooterCol title="Keşfet" links={NAV} />
+        <FooterCol title="Keşfet" links={NAV_LINKS} />
         <FooterCol title="Kurumsal" links={LEGAL} />
       </div>
       <div className="border-t border-white/10">
