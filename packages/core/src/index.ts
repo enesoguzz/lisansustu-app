@@ -9,3 +9,4 @@ export * from "./schema";
 export * from "./listing";
 export * from "./import";
 export * from "./prediction";
+export * from "./study/index";

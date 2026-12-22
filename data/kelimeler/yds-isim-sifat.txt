@@ -1,0 +1,44 @@
+# ad: Akademik isim ve sıfatlar
+# sınav: YDS
+# açıklama: Akademik metinlerin temel isimleri ve sıfatları.
+# örnek: evet
+abundant = bol, bereketli | Fresh water is *abundant* in this region thanks to its many rivers and lakes.
+accurate = doğru, kesin | A clock that loses ten minutes a day is not *accurate*.
+adequate = yeterli | Without *adequate* sleep, students cannot concentrate in class.
+adverse = olumsuz, ters | The drug was withdrawn because of its *adverse* effects on the liver.
+ambiguous = belirsiz, iki anlamlı | The sentence is *ambiguous* because it can be understood in two different ways.
+approach = yaklaşım | The traditional *approach* to teaching grammar relies on memorizing rules.
+assumption = varsayım | The theory rests on the *assumption* that people always act rationally.
+beneficial = faydalı | Walking every day is *beneficial* to the heart.
+circumstance = koşul, durum | Under no *circumstance* should you open this door.
+coherent = tutarlı, bağdaşık | A good essay is *coherent*: each paragraph follows logically from the last.
+comprehensive = kapsamlı | The *comprehensive* report covers every aspect of the problem.
+consequence = sonuç | Rising sea levels are a direct *consequence* of melting ice.
+controversial = tartışmalı | The *controversial* law divided the country and led to heated debates.
+crucial = hayati, kritik | Oxygen is *crucial* for human survival.
+decline = düşüş, gerileme | The steady *decline* in birth rates means there are fewer children every year.
+deficiency = eksiklik, yetersizlik | Vitamin C *deficiency* causes a disease called scurvy.
+dense = yoğun, sık | Sunlight can hardly reach the ground in such a *dense* forest.
+diverse = çeşitli, farklı | London has a *diverse* population, with people from almost every country.
+evidence = kanıt | The police had no *evidence* that he had committed the crime.
+fragile = kırılgan | These glasses are very *fragile*, so pack them carefully.
+hazard = tehlike | Smoking near petrol pumps is a serious fire *hazard*.
+hypothesis = hipotez, denence | Scientists design experiments to test a *hypothesis*.
+inevitable = kaçınılmaz | Death is *inevitable*; no living thing can escape it.
+inherent = doğasında olan, içkin | Risk is *inherent* in extreme sports; you cannot remove it completely.
+innovation = yenilik | The smartphone was an *innovation* that changed how people communicate.
+insight = kavrayış, içgörü | Her diaries give us a rare *insight* into daily life in the 18th century.
+obstacle = engel | The fallen tree was an *obstacle* that blocked the road.
+obsolete = modası geçmiş, kullanılmayan | Typewriters became *obsolete* once computers were widely available.
+prominent = önde gelen, belirgin | She is a *prominent* scientist whose name is known around the world.
+prosperity = refah | After years of poverty, the country finally enjoyed peace and *prosperity*.
+reluctant = isteksiz, gönülsüz | He was *reluctant* to speak in public because he was very shy.
+scarce = kıt, az bulunur | Water is *scarce* in the desert.
+shortage = kıtlık, eksiklik | Because of the *shortage* of nurses, hospitals are hiring from abroad.
+significant = önemli, anlamlı | There was a *significant* difference between the two groups, so the result was not due to chance.
+sufficient = yeterli | One litre of paint is *sufficient* to cover the whole wall.
+threat = tehdit | Plastic waste is a serious *threat* to sea turtles.
+vague = belirsiz, muğlak | I have only a *vague* memory of my grandfather, as I was two when he died.
+valid = geçerli | Your passport must be *valid* for at least six months after your trip.
+vulnerable = savunmasız, hassas | Newborn babies are *vulnerable* to infection.
+widespread = yaygın | The storm caused *widespread* damage across the whole country.

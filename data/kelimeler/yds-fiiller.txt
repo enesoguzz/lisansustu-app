@@ -1,0 +1,44 @@
+# ad: Akademik fiiller
+# sınav: YDS
+# açıklama: Okuma parçalarında ve cümle tamamlamada sık geçen fiiller.
+# örnek: evet
+abandon = terk etmek, vazgeçmek | The crew had to *abandon* the sinking ship and get into the lifeboats.
+accelerate = hızlandırmak | Adding a catalyst will *accelerate* the reaction, so it will finish in minutes instead of hours.
+acquire = edinmek, elde etmek | Children *acquire* their first language without any formal lessons.
+adapt = uyum sağlamak, uyarlamak | Animals that cannot *adapt* to the changing climate may die out.
+allocate = tahsis etmek, ayırmak | The government will *allocate* two million dollars of its budget to cancer research.
+anticipate = öngörmek, beklemek | Economists *anticipate* that prices will rise again next year.
+assess = değerlendirmek | Teachers use exams to *assess* what students have learned.
+attain = ulaşmak, erişmek | It took her ten years of training to *attain* the rank of captain.
+attribute = atfetmek, bağlamak | Doctors *attribute* the rise in lung disease to air pollution.
+cease = sona ermek, durmak | The factory will *cease* production in May and close its doors for good.
+coincide = aynı zamana denk gelmek | The festival dates *coincide* with the school holidays, so many families can attend.
+compensate = telafi etmek, tazmin etmek | The airline agreed to *compensate* passengers for their lost luggage.
+comprise = içermek, oluşmak | The islands *comprise* a total land area of 500 square kilometres.
+conceal = gizlemek, saklamak | He wore a hat to *conceal* the scar on his forehead.
+confine = sınırlamak, hapsetmek | The guards *confine* dangerous prisoners to their cells all day.
+contradict = çelişmek | The two witnesses *contradict* each other: one says the car was red, the other says it was blue.
+derive = türemek, elde etmek | Many English words *derive* from Latin.
+deteriorate = kötüleşmek | Without treatment, the patient's condition will *deteriorate* rapidly.
+diminish = azalmak, azaltmak | The painkiller's effect will *diminish* after about four hours.
+distinguish = ayırt etmek | People who are colour-blind often cannot *distinguish* red from green.
+eliminate = ortadan kaldırmak, elemek | The vaccine helped to *eliminate* smallpox worldwide.
+emerge = ortaya çıkmak | Butterflies *emerge* from their cocoons in spring.
+emphasize = vurgulamak | Speakers often raise their voice to *emphasize* an important point.
+enhance = geliştirmek, artırmak | A pinch of salt can *enhance* the flavour of chocolate.
+exceed = aşmak, geçmek | Drivers who *exceed* the speed limit must pay a fine.
+exploit = sömürmek, yararlanmak | Some companies *exploit* workers by paying them far below the minimum wage.
+facilitate = kolaylaştırmak | The new bridge will *facilitate* trade between the two cities.
+hinder = engellemek, aksatmak | Heavy snow continued to *hinder* the rescue teams, who could not reach the village.
+imply = ima etmek | She did not say it directly, but her tone seemed to *imply* that he was lying.
+inhibit = engellemek, baskılamak | Certain drugs *inhibit* the growth of bacteria.
+maintain = sürdürmek, korumak | Regular exercise helps you *maintain* a healthy weight.
+neglect = ihmal etmek | Parents who *neglect* their children may be reported to social services.
+obtain = elde etmek | You must *obtain* a visa before you travel to that country.
+overcome = üstesinden gelmek | With the help of a therapist, he managed to *overcome* his fear of flying.
+postpone = ertelemek | They decided to *postpone* the match until Sunday because of the storm.
+prevail = hüküm sürmek, üstün gelmek | In fairy tales, good will always *prevail* over evil.
+reinforce = güçlendirmek, pekiştirmek | Engineers used steel bars to *reinforce* the concrete walls.
+reveal = ortaya çıkarmak, açığa vurmak | X-rays *reveal* broken bones that cannot be seen from outside.
+sustain = sürdürmek, devam ettirmek | The planet cannot *sustain* this level of consumption forever.
+undergo = geçirmek, maruz kalmak | The patient will *undergo* heart surgery tomorrow morning.

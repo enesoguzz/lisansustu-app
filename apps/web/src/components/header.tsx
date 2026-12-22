@@ -30,18 +30,18 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Logo />
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Ana menü">
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-8" aria-label="Ana menü">
           {NAV.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="font-bold text-navy-muted transition-colors hover:text-navy"
+              className="whitespace-nowrap font-bold text-navy-muted transition-colors hover:text-navy"
             >
               {item.label}
             </Link>
           ))}
         </nav>
-        <div className={clsx("hidden items-center gap-3 transition-opacity md:flex", loading && "invisible opacity-0")}>
+        <div className={clsx("hidden items-center gap-3 transition-opacity lg:flex", loading && "invisible opacity-0")}>
           {user ? (
             <>
               {isAdmin && (
@@ -65,7 +65,7 @@ export function Header() {
           )}
         </div>
         <button
-          className="rounded-xl p-2 text-navy md:hidden"
+          className="rounded-xl p-2 text-navy lg:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Menüyü kapat" : "Menüyü aç"}
           aria-expanded={open}
@@ -79,7 +79,7 @@ export function Header() {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden border-t-2 border-navy-soft bg-white md:hidden"
+            className="overflow-hidden border-t-2 border-navy-soft bg-white lg:hidden"
             aria-label="Mobil menü"
           >
             <div className="flex flex-col gap-1 px-4 py-4">
