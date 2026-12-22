@@ -68,6 +68,26 @@ async function checks() {
     check('kurum filtresi', (await count()) === 2);
   });
 
+  // Örnek yayındaki ilanlar: şoför, ÖSYM yerleştirmesi, mühendis, A grubu uzman.
+  await section('aday bilgisi', async () => {
+    await p.goto(BASE + '/kamu-ilanlari');
+    check('bilgi girilmeden hepsi görünür', (await count()) === 4);
+    await V(p.getByLabel('KPSS puanın var mı?')).selectOption('yok');
+    check('KPSS yoksa ÖSYM yerleştirmesi gizlenir', (await count()) === 3);
+    await V(p.getByLabel('Öğrenim durumun')).selectOption('lise');
+    check('lise mezununa lisans isteyen ilanlar gizlenir', (await count()) === 1);
+    await V(p.getByLabel('Öğrenim durumun')).selectOption('lisans');
+    await V(p.getByLabel('Alanın ya da mesleğin')).selectOption('muhendislik');
+    const cards = V(p.locator('section[aria-label="Kamu ilanları"] li'));
+    check('alanı geçen ilan başta ve işaretli', (await count()) === 2 && /Alanın ilanda geçiyor.*MÜHENDİS ALIMI/s.test(await cards.first().textContent()));
+    await p.reload();
+    check('bilgiler sayfa yenilenince korunur', (await count()) === 2 && (await V(p.getByLabel('Öğrenim durumun')).inputValue()) === 'lisans');
+    await p.getByRole('button', { name: 'Yine de göster' }).click();
+    check('gizlenenler istenirse gösterilir', (await count()) === 4);
+    await p.getByRole('button', { name: 'Temizle' }).click();
+    check('bilgiler temizlenir', (await count()) === 4 && (await p.evaluate(() => localStorage.getItem('kamu-aday'))) === null);
+  });
+
   await section('kamu 3', async () => {
     const m = await (await device({ width: 360, height: 740 })).newPage();
     await m.goto(BASE + '/kamu-ilanlari');

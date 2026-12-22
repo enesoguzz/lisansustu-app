@@ -10,3 +10,4 @@ export * from "./listing";
 export * from "./import";
 export * from "./prediction";
 export * from "./public-jobs";
+export * from "./public-job-match";
