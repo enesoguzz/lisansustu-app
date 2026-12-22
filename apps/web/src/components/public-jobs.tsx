@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 import { ExternalLink, Landmark, Search } from "lucide-react";
 import { formatDate, isUpcomingJob, shortJobTitle, toIstanbulInput, type PublicJob } from "@lisansustu/core";
-import { useAuth } from "@/components/auth/auth-provider";
 import { compareText, searchable } from "@/lib/admin/format";
 import { useLoad } from "@/lib/admin/use-load";
 import { listPublicJobs } from "@/lib/public-jobs/data";
@@ -14,8 +13,7 @@ const SELECT = "w-full rounded-xl border-2 border-navy-soft bg-white px-3 py-2.5
 
 /** Kariyer Kapısı'nın RSS yayınındaki ilanlar. Logo, başlık ve kart düzeni yayının Tasarım Kılavuzu'na uyar. */
 export function PublicJobsPage() {
-  const { user } = useAuth();
-  const { data, error, loading, reload } = useLoad(`kamu-ilanlari:${user?.id ?? ""}`, listPublicJobs);
+  const { data, error, loading, reload } = useLoad("kamu-ilanlari", listPublicJobs);
   const problem = error || data?.error;
 
   return (
@@ -115,7 +113,7 @@ function JobCard({ job }: { job: PublicJob }) {
       <div className="flex min-w-0 flex-1 flex-col">
         <h2 className="break-words font-extrabold leading-tight text-navy">{job.institution || "Kurum adı ilanda"}</h2>
         <p className="mt-1.5 break-words leading-snug text-navy">{shortJobTitle(job.title)}</p>
-        {job.category && <p className="mt-2 text-xs font-semibold text-navy-muted">{job.category}</p>}
+        <p className="mt-2 text-xs font-semibold text-navy-muted">{[job.category, "Kaynak: Kariyer Kapısı"].filter(Boolean).join(" · ")}</p>
         <div className="mt-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pt-3 text-sm font-extrabold">
           <span className={isUpcomingJob(job) ? "text-amber-700" : "text-navy-muted"}>
             {job.startsAt && `${isUpcomingJob(job) ? "Başvuru başlayacak" : "Başvuru başladı"}: ${formatDate(toIstanbulInput(job.startsAt))}`}
