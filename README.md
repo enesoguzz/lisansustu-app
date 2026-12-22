@@ -9,6 +9,7 @@ Yüksek lisans ve doktora başvurularını tek yerde toplayan, kabul ihtimalini 
 - `packages/db`: Veritabanı testleri. `supabase/migrations` içindeki dosyaları gerçek bir PostgreSQL üzerinde çalıştırıp erişim kurallarını dener.
 - `supabase`: Veritabanı tabloları (elle çalıştırılan SQL dosyaları), e-posta şablonları ve kurulum notları. Bkz. `supabase/README.md`.
 - `data/imports`: Üniversite ilanlarından hazırlanmış, panelden yüklenen veri dosyaları. Bkz. `data/imports/README.md`.
+- `data/kelimeler`: ALES/YDS çalışma alanının (`/calis`) kelime listeleri. Yeni liste eklemek için bkz. `data/kelimeler/README.md`.
 
 ## Çalıştırma
 

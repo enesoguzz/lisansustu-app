@@ -13,6 +13,7 @@ export default function Page() {
           <li>Puanların ve profil bilgilerin yalnızca sana görünür. Yöneticiler ilanları yönetir; puanlarını görmez.</li>
           <li>Verilerin satılmaz, reklam amacıyla paylaşılmaz.</li>
           <li>Site, oturumunu hatırlamak için yalnızca zorunlu çerezleri kullanır. Reklam ya da izleme çerezi kullanılmaz.</li>
+          <li>Çalışma alanındaki kelime ilerlemen yalnızca kendi tarayıcında saklanır; bize gönderilmez.</li>
           <li>Bağlantılar şifrelidir (HTTPS); şifren bizde düz metin olarak tutulmaz.</li>
         </ul>
       </Block>

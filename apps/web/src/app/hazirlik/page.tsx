@@ -23,6 +23,16 @@ export default function Page() {
         ]}
       />
 
+      <div className="flex flex-col items-start gap-4 rounded-3xl bg-navy p-5 text-white sm:flex-row sm:items-center sm:justify-between md:p-7">
+        <div>
+          <p className="text-xl font-black">Okumakla kalma, çalış</p>
+          <p className="mt-1 font-semibold text-white/75">Kelime kartları, testler ve sayısal alıştırmalar.</p>
+        </div>
+        <Link href="/calis" className="btn btn-outline shrink-0">
+          Çalışmaya başla
+        </Link>
+      </div>
+
       <Block id="ales" title="ALES">
         <p>
           ALES (Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı) ÖSYM tarafından yılda birkaç kez yapılır. Sınavda <strong>50 sayısal</strong> ve{" "}
