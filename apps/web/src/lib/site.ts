@@ -9,6 +9,7 @@ export const SITE = {
 export const NAV = [
   { href: "/programlar", label: "Programlar" },
   { href: "/calis", label: "ALES/YDS Çalış" },
+  { href: "/kamu-ilanlari", label: "Kamu İlanları" },
   { href: "/hazirlik", label: "Sınav Hazırlık" },
   { href: "/rehber", label: "Rehberler" },
 ];

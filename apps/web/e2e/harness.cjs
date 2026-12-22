@@ -12,6 +12,8 @@ const { startMock, settings, sql } = require('./mock-supabase.cjs');
 
 const SITE_PORT = 3123;
 const MOCK_PORT = 54321;
+/** Kamu ilanlarının sahte RSS yayını (e2e/kamu.cjs açar). */
+const RSS_PORT = 54322;
 const BASE = `http://localhost:${SITE_PORT}`;
 const MOCK = `http://localhost:${MOCK_PORT}`;
 const WEB_DIR = path.join(__dirname, '..');
@@ -19,6 +21,7 @@ const env = {
   ...process.env,
   NEXT_PUBLIC_SUPABASE_URL: MOCK,
   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_yerel_deneme',
+  KARIYER_KAPISI_RSS_URL: `http://localhost:${RSS_PORT}/RSS?${Date.now()}`, // Next.js yanıtı .next içinde sakladığından adres her koşuda değişir
 };
 const WAIT = { timeout: 8000 };
 /** Kapalı deneme: kayıt formunda yazılan davet kodu. Sahte sunucu açılınca veritabanına eklenir. */
@@ -189,4 +192,4 @@ async function main(suites) {
   process.exit(failed ? 1 : 0);
 }
 
-module.exports = { BASE, MOCK, WAIT, INVITE, check, section, eventually, kit, openBrowser, main };
+module.exports = { BASE, MOCK, RSS_PORT, WAIT, INVITE, check, section, eventually, kit, openBrowser, main };

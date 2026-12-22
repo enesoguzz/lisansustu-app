@@ -22,6 +22,10 @@ pnpm e2e      # uçtan uca testler (sahte Supabase ile)
 pnpm --filter web demo   # siteyi örnek verilerle yerelde aç (bkz. data/ornek/README.md)
 ```
 
+## Kamu ilanları
+
+`/kamu-ilanlari` sayfası Kariyer Kapısı'nın resmî RSS yayınını (https://kariyerkapisi.gov.tr/RSS) gösterir. Yayını sitenin sunucusu okur (`apps/web/src/app/api/kamu-ilanlari`), yanıtı en çok bir saat saklar; veritabanına ilan yazılmaz. Yayındaki `pubDate` başvurunun başladığı tarihtir (gelecekte olabilir); son başvuru tarihi yoktur, ziyaretçi ilanın resmî sayfasına yönlendirilir. Sayfa, kapalı deneme açıkken de herkese açıktır. İlan metni kopyalanmaz: yalnızca başlık, kurum, tür ve tarih gösterilir, her ilanda kaynak yazar.
+
 ## Mobil uygulama için
 
 İş mantığı (`packages/core`) tarayıcıya ya da Next.js'e bağlı değildir: şart denetimi, kabul tahmini, tarih ve metin yardımcıları mobil uygulamada aynen kullanılabilir. Veriye erişim Supabase üzerinden ve veritabanındaki erişim kurallarıyla korunur; mobil uygulama aynı tabloları ve görünümleri (`listing_overview`) aynı oturumla okur.
