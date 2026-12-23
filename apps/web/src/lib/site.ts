@@ -22,9 +22,9 @@ export const NAV: (NavLink | NavGroup)[] = [
   {
     label: "Sınavlar",
     items: [
-      { href: "/calis#yds", label: "YDS", hint: "Kelime kartları ve testler" },
-      { href: "/calis#ales", label: "ALES", hint: "Sayısal ve sözel alıştırmalar" },
-      { href: "/hazirlik#dil", label: "YÖKDİL", hint: "Sınavın yapısı ve puan şartları" },
+      { href: "/calis/yds", label: "YDS", hint: "Kelime kartları ve testler" },
+      { href: "/calis/ales", label: "ALES", hint: "Sayısal ve sözel alıştırmalar" },
+      { href: "/calis/yokdil", label: "YÖKDİL", hint: "Akademik kelimeler ve testler" },
       { href: "/hazirlik", label: "Sınav Hazırlık", hint: "Sınav bilgileri ve 8 haftalık plan" },
     ],
   },

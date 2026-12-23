@@ -6,22 +6,6 @@ const { BASE, WAIT, check, section, kit, openBrowser, main } = require('./harnes
 async function checks() {
   const { browser, device, errors } = await openBrowser();
   const V = (locator) => locator.filter({ visible: true });
-  /** Sayfa içi bağlantıdan sonra bölüm başlığı, sabit menünün hemen altında mı? */
-  const inView = (page, id) =>
-    page
-      .waitForFunction(
-        (id) => {
-          const el = document.getElementById(id);
-          const header = document.querySelector('header').getBoundingClientRect();
-          const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-          const top = el ? el.getBoundingClientRect().top : -1;
-          return top >= header.bottom && (top < header.bottom + 60 || atEnd);
-        },
-        id,
-        WAIT,
-      )
-      .then(() => true, () => false);
-
   const p = await (await device({ width: 1280, height: 800 })).newPage();
   const K = kit(p);
   const nav = p.locator('nav[aria-label="Ana menü"]');
@@ -38,7 +22,7 @@ async function checks() {
     await head('Sınavlar').click();
     check('tıklama açık listeyi kapatmaz', (await links(nav)) !== '');
     await V(nav.getByRole('link', { name: /^ALES/ })).click();
-    check('ALES, çalışma alanının ALES bölümüne gider', (await K.arrives('/calis#ales')) && (await inView(p, 'ales')), p.url());
+    check('ALES kendi sayfasına gider', (await K.arrives('/calis/ales')) && (await K.heading('ALES')), p.url());
     check('seçimden sonra liste kapanır', (await links(nav)) === '', await links(nav));
     await head('Yüksek Lisans-Doktora').hover();
     check('Yüksek Lisans-Doktora alt listesi', (await links(nav)) === 'Programlar,Puanlarım,Rehberler', await links(nav));
@@ -67,7 +51,7 @@ async function checks() {
     check('telefonda alt liste açılır', (await links(mobile)).startsWith('YDS,ALES,YÖKDİL,Sınav Hazırlık'), await links(mobile));
     check('telefonda yana taşmaz', !(await m.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)));
     await V(mobile.getByRole('link', { name: /^YÖKDİL/ })).click();
-    check('YÖKDİL ilgili bölüme gider', (await M.arrives('/hazirlik#dil')) && (await inView(m, 'dil')), m.url());
+    check('YÖKDİL kendi sayfasına gider', (await M.arrives('/calis/yokdil')) && (await M.heading('YÖKDİL')), m.url());
     await mobile.waitFor({ state: 'detached', ...WAIT }).catch(() => {});
     check('seçimden sonra menü kapanır', (await mobile.count()) === 0);
     await m.getByRole('button', { name: 'Menüyü aç' }).click();

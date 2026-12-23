@@ -1,10 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft } from "lucide-react";
 import clsx from "clsx";
 import { makeNumericQuiz, NUMERIC_TOPICS, type NumericTopic } from "@lisansustu/core";
+import { BackToExam } from "./exam-choice";
 import { Quiz, type QuizItem } from "./quiz";
 import { Segmented } from "./ui";
 
@@ -39,9 +38,7 @@ export function NumericPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6 md:pt-10">
-      <Link href="/calis" className="inline-flex items-center gap-1.5 py-2 font-extrabold text-navy-muted hover:text-navy">
-        <ArrowLeft className="h-4 w-4" aria-hidden /> Çalışma alanı
-      </Link>
+      <BackToExam content="ALES" />
       <h1 className="mt-2 text-3xl font-black text-navy md:text-4xl">Sayısal: problemler</h1>
       <p className="mt-2 text-lg font-semibold text-navy-muted">
         Sorular her turda yeni sayılarla hazırlanır. Cevabın ardından çözümü adım adım görürsün.

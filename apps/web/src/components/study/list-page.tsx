@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, Layers, ListChecks, PencilLine, Shuffle, type LucideIcon } from "lucide-react";
+import { Layers, ListChecks, PencilLine, Shuffle, type LucideIcon } from "lucide-react";
 import {
   makeMixedQuiz,
   makeQuestion,
@@ -17,6 +16,7 @@ import {
   type WordList,
 } from "@lisansustu/core";
 import { listProgress, recordAnswer, resetList, useStudyProgress } from "@/lib/study/progress-store";
+import { BackToExam } from "./exam-choice";
 import { Flashcards } from "./flashcards";
 import { Matching } from "./matching";
 import { Quiz, type QuizItem } from "./quiz";
@@ -113,9 +113,7 @@ export function ListPage({ list }: { list: WordList }) {
 
   return (
     <div className="mx-auto max-w-4xl px-4 pb-24 pt-6 md:pt-10">
-      <Link href="/calis" className="inline-flex items-center gap-1.5 py-2 font-extrabold text-navy-muted hover:text-navy">
-        <ArrowLeft className="h-4 w-4" aria-hidden /> Çalışma alanı
-      </Link>
+      <BackToExam content={list.exam} />
       <div className="mt-2 flex flex-wrap items-center gap-3">
         <h1 className="text-3xl font-black text-navy md:text-4xl">{list.name}</h1>
         {list.sample && <SampleBadge />}
