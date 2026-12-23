@@ -29,9 +29,9 @@ const SLIDES: Slide[] = [
     art: <GaugeArt />,
   },
   {
-    title: "ALES ve YDS'ye planlı hazırlan",
-    text: "Çalışma planları, püf noktaları ve tez rehberleri ücretsiz.",
-    cta: { href: "/hazirlik", label: "Hazırlığa başla" },
+    title: "ALES ve YDS'ye burada çalış",
+    text: "Kelime kartları, testler ve sayısal alıştırmalar ücretsiz. Üye olmadan başlayabilirsin.",
+    cta: { href: "/calis", label: "Çalışmaya başla" },
     art: <PlanArt />,
   },
 ];

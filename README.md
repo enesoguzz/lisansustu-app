@@ -9,6 +9,7 @@ Yüksek lisans ve doktora başvurularını tek yerde toplayan, kabul ihtimalini 
 - `packages/db`: Veritabanı testleri. `supabase/migrations` içindeki dosyaları gerçek bir PostgreSQL üzerinde çalıştırıp erişim kurallarını dener.
 - `supabase`: Veritabanı tabloları (elle çalıştırılan SQL dosyaları), e-posta şablonları ve kurulum notları. Bkz. `supabase/README.md`.
 - `data/imports`: Üniversite ilanlarından hazırlanmış, panelden yüklenen veri dosyaları. Bkz. `data/imports/README.md`.
+- `data/kelimeler`: ALES/YDS çalışma alanının (`/calis`) kelime listeleri. Yeni liste eklemek için bkz. `data/kelimeler/README.md`.
 
 ## Çalıştırma
 
@@ -20,6 +21,10 @@ pnpm test     # ortak kod ve veritabanı testleri
 pnpm e2e      # uçtan uca testler (sahte Supabase ile)
 pnpm --filter web demo   # siteyi örnek verilerle yerelde aç (bkz. data/ornek/README.md)
 ```
+
+## Kamu ilanları
+
+`/kamu-ilanlari` sayfası Kariyer Kapısı'nın resmî RSS yayınını (https://kariyerkapisi.gov.tr/RSS) gösterir. Yayını sitenin sunucusu okur (`apps/web/src/app/api/kamu-ilanlari`), yanıtı en çok bir saat saklar; veritabanına ilan yazılmaz. Yayındaki `pubDate` başvurunun başladığı tarihtir (gelecekte olabilir); öğrenim, KPSS, yabancı dil ve son başvuru bilgisi yoktur. Bu şartlar `packages/core/src/public-job-requirements.ts` dosyasına elle girilir (anahtar, ilan adresindeki `i=` değeri) ve sunucu yanıta ekler; kaydı olmayan ilanda "henüz girilmedi" yazar. Sayfa, kapalı deneme açıkken de herkese açıktır. İlan metni kopyalanmaz: yalnızca başlık, kurum, tür, tarih ve şartların kısa özeti gösterilir, her ilanda kaynak yazar. Adayın girdiği öğrenim, alan, KPSS ve yabancı dil puanı yalnızca tarayıcıda saklanır; eşleştirme (`packages/core/src/public-job-match.ts`) öğrenim ve puanı bu şartlarla, alanı başlıkla karşılaştırır; şartı bilinmeyen ilanı gizlemez.
 
 ## Mobil uygulama için
 

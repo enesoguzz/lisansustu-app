@@ -8,6 +8,7 @@
     "lint": "pnpm --filter web lint",
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
+    "kelimeler": "node data/kelimeler/olustur.mjs",
     "e2e": "pnpm --filter web e2e"
   }
 }

@@ -1,0 +1,44 @@
+# ad: Sözel: sözcük bilgisi
+# sınav: ALES
+# açıklama: Paragraf ve cümlede anlam sorularında geçen, anlamı sık karıştırılan sözcükler.
+# örnek: evet
+addetmek = saymak, kabul etmek
+atfetmek = yüklemek, mal etmek
+aşikâr = apaçık, belli
+bağnaz = bir düşünceye körü körüne bağlı
+bilfiil = gerçekten yaparak, edimli olarak
+cüretkâr = atılgan, pervasız
+çetrefil = karışık, anlaşılması güç
+dolaylı = doğrudan olmayan
+duyumsamak = hissetmek
+eğreti = geçici, iyi yerleşmemiş
+eleştirel = eleştiriye dayanan
+gelgeç = geçici, hevesi çabuk biten
+görece = bağıntılı, göreli
+haiz = taşıyan, sahip
+ihtilaf = anlaşmazlık
+ikame = yerine koyma
+imtina etmek = kaçınmak, çekinmek
+indirgemek = daha basit bir duruma getirmek
+irdelemek = ayrıntılarıyla incelemek
+kanıksamak = çok tekrarlandığı için etkilenmez olmak
+kayda değer = önemli, anılmaya değer
+mahsur = kuşatılmış, çevresi sarılmış
+mahzur = sakınca, engel
+muğlak = belirsiz, açık olmayan
+mutabakat = uzlaşma, uyuşma
+müphem = belirsiz
+münferit = tek başına olan, ayrı
+nüans = ince fark, ayırtı
+öngörmek = ilerisini kestirmek
+özgün = yalnız kendine has nitelikler taşıyan
+özümsemek = sindirmek, benimseyip kendine mal etmek
+paradoks = aykırı düşünce, çelişki gibi görünen
+salt = yalnız, sadece
+teferruat = ayrıntı
+tekdüze = değişmeyen, monoton
+tezat = karşıtlık, zıtlık
+yadırgamak = alışamamak, garip bulmak
+yadsımak = inkâr etmek
+yeğlemek = tercih etmek
+yetkin = olgun, gerekli bilgiye sahip

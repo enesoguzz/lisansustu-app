@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
   transpilePackages: ["@lisansustu/core"],
   cacheComponents: true,
   partialPrefetching: true,
+  // Kamu ilanlarındaki kurum logoları (Kariyer Kapısı).
+  images: { remotePatterns: [new URL("https://kariyerkapisi.gov.tr/UPS/**")] },
   async headers() {
     return [{ source: "/:path*", headers: SECURITY_HEADERS }];
   },

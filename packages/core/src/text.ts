@@ -23,6 +23,14 @@ export function slugify(input: string): string {
     .replace(/-+$/g, "");
 }
 
+/** Karşılaştırma için: Türkçe harfleri sadeleştirir ve küçültür. "MÜHENDİSİ" → "muhendisi" */
+export function foldTurkish(input: string): string {
+  return Array.from(input.normalize("NFC"))
+    .map((ch) => TR_MAP[ch] ?? ch)
+    .join("")
+    .toLowerCase();
+}
+
 /** Tek satırlık metinde art arda boşlukları teke indirir, baştaki ve sondaki boşlukları atar. */
 export function squish(input: string): string {
   return input.replace(/\s+/g, " ").trim();

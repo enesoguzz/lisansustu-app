@@ -1,0 +1,34 @@
+# ad: Bağlaçlar ve geçiş ifadeleri
+# sınav: YDS
+# açıklama: Cümle tamamlama ve paragraf sorularının anahtarı olan bağlaçlar.
+# örnek: evet
+although = -e rağmen, her ne kadar
+as long as = -dığı sürece
+as soon as = -er -mez
+because of = yüzünden, nedeniyle
+besides = ayrıca, bunun yanı sıra
+consequently = sonuç olarak, bu nedenle
+despite = -e rağmen (isimle)
+due to = -den dolayı, nedeniyle
+even if = -se bile
+for instance = örneğin
+furthermore = dahası, ayrıca
+hence = bu yüzden, bu nedenle
+however = ancak, bununla birlikte
+in addition to = -e ek olarak
+in case = -ması ihtimaline karşı
+in contrast to = -in aksine
+in order to = -mek için, amacıyla
+instead of = -in yerine
+likewise = benzer şekilde
+meanwhile = bu arada
+nevertheless = yine de, bununla birlikte
+on behalf of = adına
+otherwise = aksi takdirde
+provided that = -mesi koşuluyla, -dığı sürece
+rather than = -mektense, -in yerine
+regardless of = -e bakılmaksızın
+so that = -sın diye, amacıyla
+unless = -medikçe
+until = -e kadar
+whereas = oysa, -iken
